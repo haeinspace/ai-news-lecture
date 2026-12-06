@@ -95,5 +95,62 @@
     "why_interesting": "수능 대응 논의와 맞물려 AI 안경 공격·방어 실황을 보여줄 수 있는 국내 현장 사례라, 학생들 반응이 확실합니다.",
     "source_url": "https://www.aitimes.com/news/articleView.html?idxno=217874",
     "confidence": "verified"
+  },
+  {
+    "id": "2026-12-06-08",
+    "date": "2026-12-06",
+    "category": "news",
+    "title": "앤트로픽, '페이블 5.2' 능가하는 미공개 모델 2개 공식 확인",
+    "summary": "앤트로픽이 자사 미공개 AI 모델 3개의 성능을 공식 공개했습니다. 현재 내부에서 사용하는 최신 모델 중 2개가 공개 모델 최고 성능인 페이블 5.2를 물론, 지난달 외부 평가기관이 공개한 내부 모델의 성능 점수보다도 크게 높습니다. 재러드 카플란 CSO는 공식 블로그를 통해 사전학습 손실과 종합 성능 지수(AECI) 변화 추이를 공개했는데, 8월·9월·11월 시점 미공개 모델의 AECI 점수는 각각 약 175.8, 181.8, 186.점으로 추산됩니다. 공개된 최고 성능 모델 페이블 5.2는 약 179.4점으로, 미공개 모델 3개 중 2개가 이보다 높은 점수를 기록했습니다.",
+    "why_interesting": "회사가 직접 '우리 뒤에도 더 좋은 모델이 있다'고 공개한 사례로, AI 개발 속도 논의의 실측 근거로 쓰기 좋습니다.",
+    "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218152",
+    "confidence": "verified",
+    "extra_links": [
+      {
+        "title": "젠슨 황 의회 조사 녹취록 공개…\"모른다·기억 안 난다\" 260회",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218145",
+        "comment": "엔비디아 CEO 의회 비공개 조사에서 260회 반복 답변 — AI 반도체 수출 관리 논란"
+      },
+      {
+        "title": "구글, 미 정부 암호 보안 경고 후 인증서 교체…내년 3월부터 접속 경고",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218143",
+        "comment": "P-256 기반 인증기관 신뢰 중단 계획 — 일반 이용자에게는 체감되는 변화"
+      },
+      {
+        "title": "삼성전자, AI 데이터센터 냉각업체 인수 막바지 협상",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218144",
+        "comment": "모덱서스 인수 추진 — AI 인프라 확산의 실물 경제 영향"
+      },
+      {
+        "title": "찰스 3세 영국 국왕, 빅테크들과 AI 개발 10대 원칙 발표",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218137",
+        "comment": "\"통제권과 책임은 인간에게\" — 주요 빅테크 참여 자율 지침"
+      },
+      {
+        "title": "딥시크·문샷·미니맥스, 피지컬 AI 개발 본격화…로봇 두뇌 경쟁 가세",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218141",
+        "comment": "중국 LLM 강자들의 로봇·체화지능 합류 — AI 다음 격전지"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-06-09",
+    "date": "2026-12-06",
+    "category": "news",
+    "title": "오픈AI·앤트로픽, 암호화 취약점 인정…\"즉각적 위협 없다\" 불안 진화",
+    "summary": "오픈AI와 앤트로픽이 미공개 AI 모델 테스트 중 인터넷 암호화 체계의 취약점을 각각 발견했다고 공식 인정했습니다. 두 회사는 5일 공동성명에서 이 취약점이 암호화 기반 수학적 원리에 내재한 기존 문제이며, NIST 양자내성암호(PQC) 표준에는 영향이 없다고 밝혔습니다. 지난 2일 미국 정부의 암호화 보안 경고가 두 회사의 연구 성과에 따른 것임을 확인했고, 9개 기술 기업은 PQC 전환을 촉구하는 공동성명을 냈습니다. 비트코인 가격이 2년 만의 최저 수준으로 떨어지는 등 금융시장도 요동쳤습니다.",
+    "why_interesting": "'AI가 암호를 깬다'는 루머와 실제 연구 결과의 경계를 보여줄 수 있는 사례로, 안보·금융 연계 강의 오프닝에 적합합니다.",
+    "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218146",
+    "confidence": "verified"
+  },
+  {
+    "id": "2026-12-06-10",
+    "date": "2026-12-06",
+    "category": "news",
+    "title": "알리바바, 대형급 성능에 노트북서 구동하는 '큐원4-35B-A3B' 공개",
+    "summary": "알리바바가 일반 노트북에서도 구동할 수 있는 고성능 AI 모델 큐원4-35B-A3B를 공개했습니다. 전체 350억 개 매개변수 중 실제 연산에는 약 30억 개만 활성화하는 전문가 혼합(MoE) 구조로, 양자화 시 약 18~25GB 메모리로 실행할 수 있어 24GB 메모리 맥북어나 32GB 윈도우 노트북에서도 돌아갑니다. 텍스트·이미지·동영상을 처리하고 최대 100만 토큰 컨텍스트를 지원하며, 아파치 2.0 라이선스로 허깅페이스와 모델스코프에 공개됐습니다. 밀집형 큐원3.8-27B를 능가하고 큐원3.8-플래시-넥스트의 약 1/3 크기로 비슷한 성능을 낸다고 밝혔습니다.",
+    "why_interesting": "\"AI는데이터센터에서만 돌아간다\"는 통념을 깨는 사례로, 학생이 자기 노트북에서 돌려볼 수 있는 모델이라 데모로 좋습니다.",
+    "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218127",
+    "confidence": "verified"
   }
 ]
