@@ -1,6 +1,136 @@
 {
-  "updated_at": "2026-12-10T09:21:32+09:00",
+  "updated_at": "2026-12-11T11:11:53+09:00",
   "items": [
+    {
+      "id": "2026-12-11-08",
+      "date": "2026-12-11",
+      "category": "paper",
+      "title": "HarnessTax: 코딩 에이전트는 왜 '하네스' 때문에 5.1배 더 비싼가",
+      "summary": "UC버클리·아레나 연구진이 같은 AI 모델이라도 어떤 실행 도구(하네스)에서 돌리느냐에 따라 비용이 최대 5.1배 차이 난다는 연구 'HarnessTax'를 아카이브에 공개했다. 클로드 코드, 코덱스 CLI, 오픈소스 '파이'를 8개 모델·4개 벤치마크로 비교한 결과, 절반의 비교에서 성공률 차이는 5%포인트 이내인데 비용은 크게 갈렸다. 비용을 키운 주범은 매 호출마다 반복 전송되는 시스템 지침, 도구 설명, 누적 대화 맥락으로, 실제 쓰지 않는 도구의 설명도 돈이 됐다. 하위 에이전트 기능을 켰더니 비용만 3배 늘고 성공률 개선은 유의미하지 않아, 연구진은 이를 '하네스 세금'이라 불렀다.",
+      "tip": "'같은 모델인데 왜 비용이 다를까?'라는 실무자의 흔한 의문에 측정된 답을 주고, 에이전트 튜닝의 숨은 비용을 한 가지 개념으로 설명할 수 있다.",
+      "source_name": "arxiv.org",
+      "source_url": "https://arxiv.org/abs/2612.05657",
+      "verified": true,
+      "unverified_fun": false,
+      "related": []
+    },
+    {
+      "id": "2026-12-11-07",
+      "date": "2026-12-11",
+      "category": "story",
+      "title": "뉴럴링크 참가자, 생각으로 로봇 팔 조종해 '9년 만의' 혼자 식사",
+      "summary": "뉴럴링크 뇌-컴퓨터 인터페이스 임상시험 참가자가 엔지니어 지원 없이 집에서 생각만으로 로봇 팔을 움직여 스스로 식사하는 모습이 공개됐다. FDA가 임상시험 '컨보이'에서 참가자의 독립적 로봇 팔 사용을 승인하면서 가정 내 사용이 가능해졌다. 25세에 척수 손상으로 목 아래가 마비된 참가자는 \"9년 만에 추수감사절에 스스로 식사했고, 어머니도 먹여주는 대신 자신의 식사를 할 수 있었다\"고 말했다. 뇌 운동 영역의 신호를 실시간 해석해 팔 이동·손목 회전·집게 조작을 동시에 제어하며, 식사 동작 소요 시간은 40% 이상 줄었다.",
+      "tip": "BCI 기술의 추상적 설명보다 '9년 만의 추수감사절'이라는 한 문장이 AI·뉴로테크의 의미를 즉각 전달하는 명장면 오프닝이 된다.",
+      "source_name": "aitimes.com",
+      "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218307",
+      "verified": true,
+      "unverified_fun": false,
+      "related": []
+    },
+    {
+      "id": "2026-12-11-06",
+      "date": "2026-12-11",
+      "category": "story",
+      "title": "챗GPT 질문 1회의 전기량은 TV 15초…평균은 2분, 물은 참깨 한알",
+      "summary": "오픈AI가 실제 사용자 요청과 데이터센터 운영 기록을 바탕으로 챗GPT·코덱스 요청 1건의 전력·물 소비량을 공개했다. 일반 요청 1건의 전력량은 중앙값 0.33Wh로 TV를 약 15초 켜는 수준이지만, 복잡한 추론·코딩을 포함한 평균은 2.9Wh로 약 9배였다. 데이터센터 직접 소비 물은 중앙값이 참깨 한알 크기의 0.002mL인 반면 평균은 0.97mL로 격차가 컸다. 탄소 배출은 요청당 평균 1.5g으로 내연기관 자동차 6m 주행과 비슷한 수준으로 추산됐다.",
+      "tip": "'챗GPT 한 번 쓰면 전기 얼마?'라는 청중의 막연한 궁금증을 TV 초 단위·참깨 물방울 같은 구체 이미지로 답해줘서 참여도가 높다.",
+      "source_name": "aitimes.com",
+      "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218302",
+      "verified": true,
+      "unverified_fun": false,
+      "related": []
+    },
+    {
+      "id": "2026-12-11-05",
+      "date": "2026-12-11",
+      "category": "news",
+      "title": "구글, '제미나이 4' 고성능 API 가격 두 배 인상…할인 종료",
+      "summary": "구글이 고성능 모델 '제미나이 4 카본'과 '아르곤'의 출시 기념 할인을 종료하며 API 가격을 두 배로 올렸다. 입력 토큰 100만개당 2달러였던 요금은 4달러로, 출력은 10달러에서 20달러로 인상됐다. 15일부터는 아르곤 요청을 카본으로 자동 전환해 사실상 아르곤 API를 종료한다. 가격 하락이 이어지던 올해 흐름 속에서 동일 모델 가격 2배 인상은 이례적이라는 평가가 나온다.",
+      "tip": "'AI 가격은 계속 싸진다'는 통념이 깨진 드문 사례로, 에이전트 시대의 토큰 비용 관리 이슈를 자연스럽게 연결할 수 있다.",
+      "source_name": "aitimes.com",
+      "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218203",
+      "verified": true,
+      "unverified_fun": false,
+      "related": []
+    },
+    {
+      "id": "2026-12-11-04",
+      "date": "2026-12-11",
+      "category": "news",
+      "title": "오픈AI, 챗GPT서 폭력 위험 징후 감지 시 대화 종료·계정 정지",
+      "summary": "오픈AI가 안전 전문기관 문샷(Moonshot)과 공동 개발한 신규 보호 조치를 공개했다. 기존이 심각한 위험 확인 후 사후 조치였다면, 새 체계는 폭력 위험 징후가 나타나는 초기 단계부터 자동 개입한다. 폭력에 대한 지속적 집착이 감지되면 경고 표시, 타인 위협 가능성이 판단되면 대화 종료이며, 종료된 대화는 다시 볼 수 없고 위기 지원 기관 안내가 제공된다. 같은 행동이 반복되면 24시간 계정 차단을, 심각 위반 시 영구 정지까지 가능하도록 했다.",
+      "tip": "'위험 징후 사전 차단'이라는 AI 플랫폼 검열의 새 단계는 AI 윤리·표현의 자유 토론을 뜨겁게 만드는 소재다.",
+      "source_name": "aitimes.com",
+      "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218303",
+      "verified": true,
+      "unverified_fun": false,
+      "related": []
+    },
+    {
+      "id": "2026-12-11-03",
+      "date": "2026-12-11",
+      "category": "news",
+      "title": "앤트로픽·오픈AI, AI 에이전트용 개방형 인증 표준 'WAG' 개발",
+      "summary": "앤트로픽과 오픈AI, 주요 보안 기업들이 AI 에이전트의 신원과 권한을 관리하는 개방형 표준 'WAG(Workload Authorization Grant)'를 공동 개발했다. 기업이 여러 AI 에이전트를 운영할 때 공통 API 키를 쓰는 관행은 추적과 권한 통제가 어렵다는 문제를 OAuth 기반으로 해결한 방식이다. 에이전트마다 유효기간이 짧은 고유 인증 정보를 발급하고 최소 권한만 부여하며, 개별 활동 추적과 권한 회수도 가능하다. 데이터독·포스트호그의 MCP 서버가 이미 지원하고 CVS 헬스도 사내 시스템 연동에 활용 중이다.",
+      "tip": "MCP가 '연결의 표준'이었다면 WAG는 '신원의 표준' — 에이전트 시대의 인프라 규격 경쟁을 설명하는 핵심 개념이다.",
+      "source_name": "aitimes.com",
+      "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218300",
+      "verified": true,
+      "unverified_fun": false,
+      "related": []
+    },
+    {
+      "id": "2026-12-11-02",
+      "date": "2026-12-11",
+      "category": "news",
+      "title": "엔비디아, 지연된 분기보고서 제출…젠슨 황 기본급 1달러로 삭감",
+      "summary": "엔비디아가 내부 회계 통제 문제로 미뤘던 분기보고서를 연장 기한 마지막 날 SEC에 제출했다. 제출 지연은 젠슨 황 CEO 등의 이해충돌 의혹을 조사하는 과정에서 사내 보고 체계의 허점이 드러나면서 발생했다. 황 CEO는 행동강령 위반으로 한때 사임하며 미확정 주식 보상을 포기했고, 복귀 후 기본급을 1달러로 낮추고 성과급·신규 주식 보상을 제한받기로 했다. 포기한 주식 보상 가치는 사임 당시 기준으로 약 1억8900만달러로 평가됐다.",
+      "tip": "AI 호황의 상징인 엔비디아 CEO가 '1달러 연봉' 신세로 전락한 사건은 AI 산업 권력·거버넌스 수업을 열기에 안성맞춤이다.",
+      "source_name": "aitimes.com",
+      "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218317",
+      "verified": true,
+      "unverified_fun": false,
+      "related": []
+    },
+    {
+      "id": "2026-12-11-01",
+      "date": "2026-12-11",
+      "category": "news",
+      "title": "아모데이, 타임 '2026 올해의 인물'…2년 연속 AI 주역 선정",
+      "summary": "다리오 아모데이 앤트로픽 CEO가 타임지가 선정한 '2026년 올해의 인물'로 10일(현지시간) 발표됐다. 타임은 새로운 형태의 지능을 개척하고 시대를 규정하는 AI 개발 경쟁을 이끈 점을 선정 이유로 들었다. 지난해 'AI의 설계자들' 8인 공동 선정에 이어 2년 연속 AI 인물이 올해의 인물에 오르면서, 아모데이는 올해는 단독 표지 인물이 됐다. 기사에서는 책임 있는 AI를 강조해온 앤트로픽이 실제로는 경쟁을 가속하고 있다는 전·현직 관계자들의 비판도 함께 다뤘다.",
+      "tip": "AI 안전을 가장 크게 외치는 인물이 올해의 인물에 뽑혔다는 역설 자체가 'AI 경쟁 vs 안전' 논쟁을 여는 최고의 오프닝 소재다.",
+      "source_name": "aitimes.com",
+      "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218318",
+      "verified": true,
+      "unverified_fun": false,
+      "related": [
+        {
+          "title": "오픈AI, '닷츠'로 사용자 대신 전화 테스트…AI 통화 대행 경쟁 합류",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218311",
+          "note": "AI 비서가 사람 대신 전화를 거는 시대가 열리고 있다"
+        },
+        {
+          "title": "오픈AI, AI 에이전트 16개로 자동차 설계 개선…공기저항 9.3% 감소",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218296",
+          "note": "여러 에이전트를 팀으로 짜서 엔지니어링 문제를 푼 실증 사례"
+        },
+        {
+          "title": "챗GPT, 미국 아이폰 앱 2년 연속 1위...제미나이 10위서 2위로",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218308",
+          "note": "AI 챗봇이 앱스토어 1·2위를 점령한今年の 판도"
+        },
+        {
+          "title": "스포티파이, AI로 음악 산업 급변 속 조직 개편...400명 감원",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218292",
+          "note": "생성형 AI가 바꾸는 음악 산업과 고용의 현실"
+        },
+        {
+          "title": "암호학자들, 클로드 암호 해독 제한에 반발…\"정당한 연구도 차단\"",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218316",
+          "note": "AI 이중용도성과 연구 자유 사이의 긴장을 보여주는 후속 논란"
+        }
+      ]
+    },
     {
       "id": "2026-12-10-07",
       "date": "2026-12-10",
