@@ -130,12 +130,22 @@ a.gcard:hover { box-shadow: var(--card-shadow-hover); }
 .gcard .conf { font-size: .66rem; flex: 0 0 auto; }
 footer.page { max-width: 980px; margin: 0 auto; padding: 0 24px 36px;
   color: var(--faint); font-size: .78rem; }
+/* 사이트 메뉴 (2026-12-20, 사용자 지시): 뉴스 큐레이션 / 쇼츠 소재 추천 */
+nav.sitemenu { margin-top: 16px; display: flex; gap: 20px; font-size: .95rem;
+  font-weight: 600; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+nav.sitemenu a { color: var(--muted); text-decoration: none; }
+nav.sitemenu a:hover { color: var(--text); text-decoration: underline; }
+nav.sitemenu a.here { color: var(--text); }
 </style>
 </head>
 <body>
 <header>
   <h1><a href="index.html">AI 강의 뉴스 큐레이션</a></h1>
   <div class="updated">마지막 업데이트: 2026-12-20</div>
+  <nav class="sitemenu">
+    <a class="here" href="index.html">AI 뉴스 큐레이션</a>
+    <a href="shorts.html">AI 쇼츠 소재 추천</a>
+  </nav>
   <nav class="topnav">
     <a href="index.html">최신 (최근 30일)</a>
     <a href="archive/index.html">지난 아카이브 보기</a>

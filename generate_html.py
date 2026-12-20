@@ -151,6 +151,12 @@ a.gcard:hover { box-shadow: var(--card-shadow-hover); }
 .gcard .conf { font-size: .66rem; flex: 0 0 auto; }
 footer.page { max-width: 980px; margin: 0 auto; padding: 0 24px 36px;
   color: var(--faint); font-size: .78rem; }
+/* 사이트 메뉴 (2026-12-20, 사용자 지시): 뉴스 큐레이션 / 쇼츠 소재 추천 */
+nav.sitemenu { margin-top: 16px; display: flex; gap: 20px; font-size: .95rem;
+  font-weight: 600; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+nav.sitemenu a { color: var(--muted); text-decoration: none; }
+nav.sitemenu a:hover { color: var(--text); text-decoration: underline; }
+nav.sitemenu a.here { color: var(--text); }
 """
 
 PAGE_TEMPLATE = """<!DOCTYPE html>
@@ -165,6 +171,10 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 <header>
   <h1><a href="@@HREF_INDEX@@">AI 강의 뉴스 큐레이션</a></h1>
   <div class="updated">마지막 업데이트: @@LAST_UPDATED@@</div>
+  <nav class="sitemenu">
+    <a class="here" href="@@HREF_INDEX@@">AI 뉴스 큐레이션</a>
+    <a href="@@HREF_SHORTS@@">AI 쇼츠 소재 추천</a>
+  </nav>
   <nav class="topnav">
     <a href="@@HREF_INDEX@@">최신 (최근 30일)</a>
     <a href="@@HREF_ARCHIVE@@">지난 아카이브 보기</a>
@@ -336,11 +346,12 @@ def card_html(e):
     )
 
 
-def render_page(title, content, last_updated, gen_date, href_index, href_archive, controls=""):
+def render_page(title, content, last_updated, gen_date, href_index, href_archive, controls="", href_shorts="shorts.html"):
     out = PAGE_TEMPLATE
     for key, val in (("@@TITLE@@", esc(title)), ("@@CSS@@", CSS), ("@@CONTENT@@", content),
                      ("@@LAST_UPDATED@@", esc(last_updated)), ("@@GEN_DATE@@", gen_date),
                      ("@@HREF_INDEX@@", href_index), ("@@HREF_ARCHIVE@@", href_archive),
+                     ("@@HREF_SHORTS@@", href_shorts),
                      ("@@CONTROLS@@", controls)):
         out = out.replace(key, val)
     return out
@@ -369,7 +380,8 @@ def main():
         counts[m] = len(m_entries)
         content = "\n".join(card_html(e) for e in m_entries) or empty_box()
         page = render_page(f"{m} 아카이브 — AI 강의 뉴스 큐레이션", content,
-                           last_updated, gen_date, "../index.html", "index.html")
+                           last_updated, gen_date, "../index.html", "index.html",
+                           href_shorts="../shorts.html")
         (ARCHIVE_DIR / f"{m}.html").write_text(page, encoding="utf-8")
 
     # 2) 아카이브 인덱스: archive/index.html
@@ -381,7 +393,8 @@ def main():
     else:
         content = empty_box()
     page = render_page("지난 아카이브 — AI 강의 뉴스 큐레이션", content,
-                       last_updated, gen_date, "../index.html", "index.html")
+                       last_updated, gen_date, "../index.html", "index.html",
+                       href_shorts="../shorts.html")
     (ARCHIVE_DIR / "index.html").write_text(page, encoding="utf-8")
 
     # 3) 메인은 최근 30일 항목 (최신순) + 검색/필터
