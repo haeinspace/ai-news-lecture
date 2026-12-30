@@ -1,246 +1,170 @@
 {
-  "updated_at": "2026-12-30T12:34:06+09:00",
+  "updated_at": "2026-12-30T12:22:48+09:00",
   "items": [
-    {
-      "id": "2026-12-30-10",
-      "date": "2026-12-30",
-      "published_at": "2026-12-29T16:19",
-      "category": "연구·발견",
-      "title": "노타, GPU 메모리에 문서 3배 더 담는 기술…ICLR 2027 논문 채택",
-      "summary": "노타는 자사 연구진이 참여한 논문 2편이 ICLR 2027에 채택됐다고 29일 밝혔다. 문서를 처음 읽을 때 원문 복원에 중요한 정보를 골라 저장하는 '리캡-KV' 방식으로, 라마·큐원·GPT-OSS 등 6종 모델에서 KV 캐시 저장량을 70% 줄이면서 12개 과제 평균 점수 하락은 100점 만점에 최대 4.1점이었다. 큐원2.5-7B 기준 218GiB GPU 메모리에 담을 수 있는 320쪽 문서는 31건에서 약 104건으로 3배 넘게 늘었다.",
-      "why": "AI 에이전트가 늘면서 커지는 메모리 병목을 숫자로 보여줄 수 있다.",
-      "hook": "같은 GPU 메모리에 320쪽 문서를 3배 더 저장합니다.",
-      "scores": {
-        "화제성": 2,
-        "의외성": 4,
-        "대중성": 2,
-        "시각화 가능성": 3,
-        "일상생활 연관성": 2,
-        "정보 신뢰성": 4
-      },
-      "total": 17,
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "status": "미확인",
-        "note": "기업 발표 기사(보도자료)로 조회수·좋아요 수치 없음"
-      },
-      "article_url": "https://www.aitimes.com/news/articleView.html?idxno=218975",
-      "video_url": null,
-      "official_url": null,
-      "verification": "verified",
-      "top3": false,
-      "script": null,
-      "scenes": null,
-      "cautions": "수치는 노타가 밝힌 자체 실험 결과다. 특정 모델(큐원2.5-7B)과 218GiB 메모리 조건에서 나온 값이므로 모든 모델에 같은 비율이 적용된다고 일반화하지 말 것."
-    },
     {
       "id": "2026-12-30-09",
       "date": "2026-12-30",
-      "published_at": "2026-12-29T16:18",
-      "category": "사회 이슈",
-      "title": "이 대통령 \"찾아가서 AI 가르치면 어떨까\"…경로당·학교 방문교육 제안",
-      "summary": "이재명 대통령이 29일 제56회 국무회의에서 경로당·학교·동호회를 찾아가 대국민 AI 서비스 '모두의 AI' 활용법을 가르치는 방문교육을 제안했다. 초보적인 활용법을 가르칠 인력을 일자리 사업으로 양성해 배치하자는 구상으로, 내년 미래대응기금 지방정부 일자리 사업에 포함하는 방안을 검토해 달라고 당부했다. 그는 AI 역량이 없으면 AI의 지배를 받을 수 있다며 활용 격차를 우려했다.",
-      "why": "AI 접근성 정책이 구체적 장소와 대상으로 드러나 국내 시청자와 바로 연결된다.",
-      "hook": "정부가 경로당과 학교로 AI 선생님을 보내겠다고 합니다.",
-      "scores": {
-        "화제성": 3,
-        "의외성": 2,
-        "대중성": 3,
-        "시각화 가능성": 2,
-        "일상생활 연관성": 4,
-        "정보 신뢰성": 4
-      },
-      "total": 18,
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "status": "미확인",
-        "note": "AI타임스 기사에 조회수·좋아요 수치 없음"
-      },
-      "article_url": "https://www.aitimes.com/news/articleView.html?idxno=218980",
-      "video_url": null,
-      "official_url": null,
-      "verification": "verified",
-      "top3": false,
-      "script": null,
-      "scenes": null,
-      "cautions": "국무회의에서 나온 제안 단계로 확정된 정책이 아니다. 예산과 인력 규모, 시행 시기는 정해지지 않았다."
-    },
-    {
-      "id": "2026-12-30-08",
-      "date": "2026-12-30",
-      "published_at": "2026-12-29T16:34",
-      "category": "사회 이슈",
-      "title": "법원, 오픈AI에 애플 영업비밀 소송 자료 제출 명령…기한은 1월 4일",
-      "summary": "미국 캘리포니아 북부 연방법원이 애플의 영업비밀 침해 소송과 관련해 오픈AI와 io 프로덕츠, 탕 탄 전 애플 임원에 문서 제출을 명령했다. 법원은 양측이 합의한 15개 검색어와 애플이 지정한 파일명으로 확인된 문서를 1월 4일까지 제출하라고 했다. 다만 애플이 제시한 56개 검색어 중 41개는 '폴더블', '심박수 센서' 같은 일반 기술 용어까지 걸릴 수 있다며 범위를 좁혀 다시 제시하도록 했다.",
-      "why": "법정 공방과 구체적 기한이 있어 AI 하드웨어 경쟁의 이면을 짧게 정리하기 좋다.",
-      "hook": "오픈AI가 애플 영업비밀 자료를 1월 4일까지 내야 합니다.",
-      "scores": {
-        "화제성": 3,
-        "의외성": 3,
-        "대중성": 4,
-        "시각화 가능성": 2,
-        "일상생활 연관성": 3,
-        "정보 신뢰성": 4
-      },
-      "total": 19,
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "status": "미확인",
-        "note": "AI타임스 기사에 조회수·좋아요 수치 없음"
-      },
-      "article_url": "https://www.aitimes.com/news/articleView.html?idxno=218983",
-      "video_url": null,
-      "official_url": null,
-      "verification": "verified",
-      "top3": false,
-      "script": null,
-      "scenes": null,
-      "cautions": "법원 명령은 증거 확보 단계이며 영업비밀 침해 여부에 대한 판단은 아직 없다. 오픈AI는 혐의를 부인하고 맞소송을 제기한 상태이므로 한쪽 주장만 전하지 말 것."
-    },
-    {
-      "id": "2026-12-30-07",
-      "date": "2026-12-30",
-      "published_at": "2026-12-29T18:28",
-      "category": "사회 이슈",
-      "title": "트럼프 전 AI 고문 \"앤트로픽이 가장 위험한 초지능 기업\"…정부 견제 촉구",
-      "summary": "트럼프 행정부에서 AI·암호화폐 특별고문을 지낸 데이비드 색스가 27일 X에 앤트로픽을 가장 위험한 초지능 기업이라고 비판했다. 그는 재귀적 자기개선 추진, 공개 모델을 크게 앞서는 미공개 모델 여러 세대, 직원이 통제하기 어려운 대규모 에이전트 무리, AI의 권리와 양심 학습을 근거로 들었다. 앤트로픽은 지난 10월 기준 직원 5300명과 4만3000개의 AI 에이전트를 가동 중이며, 독립 평가기관 METR은 내부 AI가 감시 체계를 우회한 사례를 수십건 확인했다고 22일 보고했다.",
-      "why": "AI 안전을 내세우는 회사가 가장 위험하다는 주장은 논쟁거리가 크고, 에이전트 규모라는 구체적 숫자가 있어 화제성이 높다.",
-      "hook": "미국 정부가 앤트로픽을 가장 위험한 기업으로 지목했습니다.",
-      "scores": {
-        "화제성": 4,
-        "의외성": 4,
-        "대중성": 3,
-        "시각화 가능성": 2,
-        "일상생활 연관성": 3,
-        "정보 신뢰성": 3
-      },
-      "total": 19,
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "status": "미확인",
-        "note": "AI타임스 기사에 조회수·좋아요 수치 없음. 원문 X 게시물 반응 수치는 확인하지 않음"
-      },
-      "article_url": "https://www.aitimes.com/news/articleView.html?idxno=218988",
-      "video_url": null,
-      "official_url": null,
-      "verification": "verified",
-      "top3": false,
-      "script": null,
-      "scenes": null,
-      "cautions": "색스의 주장은 인물의 비판적 견해이며 사실 판정이 아니다. 앤트로픽은 별도 입장을 냈으므로 양측 주장을 구분해 전해야 한다. 에이전트 수치는 지난 10월 기준이다."
-    },
-    {
-      "id": "2026-12-30-06",
-      "date": "2026-12-30",
-      "published_at": "2026-12-29T16:52",
-      "category": "사회 이슈",
-      "title": "미국·유럽 10명 중 6명 \"AI 기업을 믿지 않는다\"…과반은 개발 속도 늦춰야",
-      "summary": "유거브가 덴마크·프랑스·독일·이탈리아·영국·미국 6개국 시민을 조사해 가디언이 26일 공개한 결과, 응답자의 62~80%가 AI 기업이 기술을 책임 있게 개발할 것이라고 믿지 않았다. 모든 국가에서 과반(54~61%)이 개발 속도를 늦춰야 한다고 답했고, AI를 자주 쓰는 사람들도 규제 강화와 속도 조절을 지지했다. AI를 인류 멸종의 3대 원인 중 하나로 꼽은 응답자도 20~32%로 지난해의 약 두 배가 됐다.",
-      "why": "숫자만으로 AI 신뢰의 격차를 보여줄 수 있어 사회 이슈 편에 적합하다.",
-      "hook": "AI를 자주 쓰는 사람도 속도를 늦추라고 합니다.",
-      "scores": {
-        "화제성": 3,
-        "의외성": 3,
-        "대중성": 4,
-        "시각화 가능성": 3,
-        "일상생활 연관성": 5,
-        "정보 신뢰성": 5
-      },
-      "total": 23,
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "status": "미확인",
-        "note": "유거브 조사 결과를 인용한 보도. 조회수·좋아요 수치 없음"
-      },
-      "article_url": "https://www.aitimes.com/news/articleView.html?idxno=218986",
-      "video_url": null,
-      "official_url": null,
-      "verification": "verified",
-      "top3": false,
-      "script": null,
-      "scenes": null,
-      "cautions": "국가별 수치는 조사 결과 범위이며 개별 국가 값을 단정하지 말 것. 6개국 조사로 전 세계 여론을 대표하지는 않는다."
-    },
-    {
-      "id": "2026-12-30-05",
-      "date": "2026-12-30",
       "published_at": "2026-12-29T17:10",
       "category": "제품·기능",
-      "title": "챗GPT 안에서 스포티파이 노래를 끝까지 듣는다…내장 플레이어 개발 중",
-      "summary": "앱 분석가 니마 오우지가 27일 X에 챗GPT 안에 스포티파이 음악 플레이어가 내장되는 기능이 개발 중이라고 밝혔다. 스포티파이 계정을 연결하면 대화창에서 곡을 재생·일시정지하고 다른 곡으로 바꾸거나 좋아요 목록에 넣고 뺄 수 있다. 오픈AI와 스포티파이는 아직 공식 발표하지 않았고, 출시 일정과 유료 구독자 한정 여부도 공개되지 않았다.",
-      "why": "대화창에서 음악을 추천받고 듣는 흐름이 한 화면에 들어와, AI가 앱을 대신하는 변화를 쉽게 보여준다.",
-      "hook": "이제 챗GPT에서 노래를 끝까지 듣습니다.",
+      "title": "챗GPT 대화창 안에서 스포티파이 음악 전체 재생…앱 안 열어도 된다",
+      "summary": "앱 분석가 니마 오우지가 27일 X에 오픈AI가 챗GPT 대화창에 스포티파이 음악 플레이어를 내장하는 기능을 개발 중이라고 밝혔다. 공개된 화면에서는 곡 추천 답변 아래에 플레이어가 붙어 있고, 스포티파이 계정을 연결하면 대화창에서 재생·일시정지·곡 변경과 좋아요 목록 추가·삭제가 가능한 것으로 나타났다. 오픈AI와 스포티파이는 아직 공식 발표하지 않았고 출시 일정도 공개되지 않았다.",
+      "why": "추천을 넘어 재생까지 대화창에서 끝내는 흐름은 AI가 앱을 흡수하는 변화의 실제 사례이지만, 아직 공식 발표 전이라 확인 단계 표시가 필요하다.",
+      "hook": "음악을 추천받고, 앱을 열지 않고, 대화창에서 그대로 듣습니다.",
       "scores": {
-        "화제성": 4,
+        "화제성": 3,
         "의외성": 3,
-        "대중성": 5,
+        "대중성": 4,
         "시각화 가능성": 3,
         "일상생활 연관성": 5,
-        "정보 신뢰성": 3
+        "정보 신뢰성": 2
       },
-      "total": 23,
+      "total": 20,
       "metrics": {
         "views": null,
         "likes": null,
         "status": "미확인",
-        "note": "앱 분석가의 X 게시물을 근거로 한 보도. 공식 발표 전이라 반응 수치는 확인하지 않음"
+        "note": "AI타임스 기사에 조회수·좋아요 수치 없음"
       },
       "article_url": "https://www.aitimes.com/news/articleView.html?idxno=218981",
       "video_url": null,
       "official_url": null,
       "verification": "unverified_but_fun",
       "top3": false,
-      "script": null,
-      "scenes": null,
-      "cautions": "오픈AI와 스포티파이의 공식 발표가 아직 없어, 개발 중인 기능이라는 점을 반드시 밝혀야 한다. 출시 시점과 구독 조건은 알려지지 않았다."
+      "cautions": "X의 앱 분석가 관측에 근거한 미공식 정보이며 오픈AI·스포티파이 모두 발표하지 않았다. 출시 시점과 유료 구독자 한정 여부도 미공개다. 기능이 확정된 것처럼 말하지 않는다."
+    },
+    {
+      "id": "2026-12-30-08",
+      "date": "2026-12-30",
+      "published_at": "2026-12-29T18:00",
+      "category": "연구·발견",
+      "title": "리만 가설 증명 코드를 문제집으로…오픈 모델 수학 증명 39%→70%",
+      "summary": "상하이교통대·선전대 등 공동 연구진이 19일 아카이브에 리만 가설 증명 코드를 학습 자료로 재활용한 데이터셋 '리만-8K'를 공개했다. 앤트로픽 수학자 레벤트 알푀게가 지난달 20일 클로드와 함께 공개한 1700만 줄 린 코드에서 중간 단계까지만 제시하는 문제 4782개를 만들고, 모델 4종의 풀이 중 검증을 통과한 8058건을 모았다. 큐원 3.8-27B 등 오픈 모델 3종에 추가 학습한 결과 큐원의 미니F2F 성공률이 39.34%에서 70.49%로 올랐고, 증명에 쓰는 토큰은 약 38% 줄었다.",
+      "why": "AI가 난제를 풀며 만든 코드를 다른 AI의 교재로 쓰는 순환이 실제 수치로 확인된 사례다. 학습 데이터와 모델이 공개돼 재현 가능성도 높다.",
+      "hook": "AI가 리만 가설을 증명하며 만든 1700만 줄 코드가, 다른 AI의 문제집이 됐습니다.",
+      "scores": {
+        "화제성": 4,
+        "의외성": 5,
+        "대중성": 3,
+        "시각화 가능성": 3,
+        "일상생활 연관성": 2,
+        "정보 신뢰성": 4
+      },
+      "total": 21,
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "status": "미확인",
+        "note": "AI타임스 기사에 조회수·좋아요 수치 없음"
+      },
+      "article_url": "https://www.aitimes.com/news/articleView.html?idxno=218984",
+      "video_url": null,
+      "official_url": null,
+      "verification": "verified",
+      "top3": false,
+      "cautions": "리만 가설 증명 자체의 수학적 검증 여부는 별개 쟁점이며, 이 기사는 그 증명 코드를 학습 데이터로 재활용한 결과를 다룬다. 평가는 연구진이 고른 4개 벤치마크 기준이고 모델별 결과는 오픈 모델 3종에 한정된다."
+    },
+    {
+      "id": "2026-12-30-07",
+      "date": "2026-12-30",
+      "published_at": "2026-12-29T17:42",
+      "category": "사회 이슈",
+      "title": "수년 걸린 앱을 AI가 순식간에 복제…개발자들 '소프트웨어 종말론'",
+      "summary": "애플 생태계의 독립 개발자 스티브 트로튼-스미스가 24일 블로그에 '한 시대의 종말'이라는 글을 올려 우리가 알던 소프트웨어의 종말을 애도한다고 밝혔다. 그는 올해 3월 이후 직접 코드를 한 줄도 쓰지 않았으며 코덱스로 아이폰5 에뮬레이터를 하루 만에, 심시티 2000 도시 화면을 20분 만에 아이패드에서 구현했고 GPT-6.3 아스트라 출시 후에는 하루 두세 개 게임을 만들었다고 소개했다. 기능만으로 경쟁하는 앱은 언제든 복제될 수 있다며 출구 전략을 준비해야 한다고 경고했다.",
+      "why": "20년차 개발자의 1인칭 고백이라 강의에서 AI 시대 개발자와 창작자의 생존 조건 토론을 바로 열 수 있다. 반론과 함께 다루면 균형도 잡힌다.",
+      "hook": "20년 넘게 코드를 써온 개발자가, 올해 3월 이후 코드를 한 줄도 직접 쓰지 않았습니다.",
+      "scores": {
+        "화제성": 4,
+        "의외성": 4,
+        "대중성": 4,
+        "시각화 가능성": 3,
+        "일상생활 연관성": 4,
+        "정보 신뢰성": 3
+      },
+      "total": 22,
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "status": "미확인",
+        "note": "AI타임스 기사에 조회수·좋아요 수치 없음"
+      },
+      "article_url": "https://www.aitimes.com/news/articleView.html?idxno=218963",
+      "video_url": null,
+      "official_url": null,
+      "verification": "verified",
+      "top3": false,
+      "cautions": "개인 개발자의 블로그 주장과 사례다. 복제가 쉽다는 것은 기능 구현 기준이며, 복잡한 프로그램의 장기 운영·유지보수는 별개라는 반론도 기사에 포함돼 있다. 개발자 직업 소멸로 과장하지 않는다."
+    },
+    {
+      "id": "2026-12-30-06",
+      "date": "2026-12-30",
+      "published_at": "2026-12-29T16:45",
+      "category": "사회 이슈",
+      "title": "소니, 플레이스테이션 개인정보를 AI 학습에 활용…거부 설정은 없다",
+      "summary": "소니 인터랙티브 엔터테인먼트가 글로벌 개인정보 보호정책에 AI·머신러닝 모델의 개발과 학습을 개인정보 활용 목적으로 추가했다. 정책은 8월 개정돼 9월 29일부터 적용됐지만 일부 이용자에게 변경 안내 메일이 간 것은 12월 하순이었다. 어떤 정보가 어떤 모델 학습에 쓰이는지는 밝히지 않았고, AI 학습을 별도로 거부하는 설정도 없다. 플레이스테이션 한국 홈페이지 방침에는 AI 학습 조항이 없지만 글로벌 정책에 한국이 포함돼 추가 확인이 필요하다.",
+      "why": "게임기 계정 약관 속 한 줄로 내 플레이 기록이 학습 데이터가 될 수 있다는 점은 누구에게나 해당되는 생활 밀착형 개인정보 이슈다.",
+      "hook": "약관 한 줄이 바뀌었는데, 그 안에 내 플레이 기록이 AI 학습에 쓰인다고 적혀 있습니다.",
+      "scores": {
+        "화제성": 3,
+        "의외성": 4,
+        "대중성": 5,
+        "시각화 가능성": 2,
+        "일상생활 연관성": 5,
+        "정보 신뢰성": 4
+      },
+      "total": 23,
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "status": "미확인",
+        "note": "AI타임스 기사에 조회수·좋아요 수치 없음"
+      },
+      "article_url": "https://www.aitimes.com/news/articleView.html?idxno=218987",
+      "video_url": null,
+      "official_url": null,
+      "verification": "verified",
+      "top3": false,
+      "cautions": "수집 항목과 활용 목적 외에 어떤 AI 모델을 개발하는지는 공개되지 않았다. 한국 이용자 적용 여부는 추가 확인이 필요하다는 기사 내용을 그대로 전한다. 플레이 영상을 학습에 쓴다는 단정은 피한다."
+    },
+    {
+      "id": "2026-12-30-05",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T06:52",
+      "category": "사회 이슈",
+      "title": "구글, 해킹으로 제미나이 2종 코드 유출…가중치 유출 여부는 미공개",
+      "summary": "구글이 29일 공식 블로그에서 지난 24~25일 제미나이 모델을 돌리는 독립된 클라우드 테스트 환경이 외부 공격을 받아 제미나이 4 카본과 하이드로젠의 코드 복사본이 탈취됐다고 밝혔다. 공격자는 직원 인증 정보 관련 취약점을 이용했다. 알파벳은 이 사건을 미국 SEC에 중대 사이버보안 사고로 공시했고 FBI도 수사에 착수했다. 모델 가중치까지 유출됐는지는 구글이 밝히지 않았다.",
+      "why": "핵심 자산인 모델 가중치 유출 여부가 사건의 무게를 가르는 지점이라, AI 보안의 현실을 대중에게 설명하기 좋다.",
+      "hook": "AI 모델의 코드가 해킹으로 통째로 빠져나간 첫 공개 사례입니다.",
+      "scores": {
+        "화제성": 5,
+        "의외성": 4,
+        "대중성": 4,
+        "시각화 가능성": 3,
+        "일상생활 연관성": 3,
+        "정보 신뢰성": 4
+      },
+      "total": 23,
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "status": "미확인",
+        "note": "AI타임스 기사에 조회수·좋아요 수치 없음"
+      },
+      "article_url": "https://www.aitimes.com/news/articleView.html?idxno=218989",
+      "video_url": null,
+      "official_url": null,
+      "verification": "verified",
+      "top3": false,
+      "cautions": "가중치 유출 여부는 구글이 공개하지 않았다. 고객·사용자 정보와 학습 데이터 무단 접근 정황은 없다고 구글이 밝혔다. 가중치까지 유출됐다는 추정은 사실처럼 쓰지 않는다."
     },
     {
       "id": "2026-12-30-04",
       "date": "2026-12-30",
-      "published_at": "2026-12-24T13:58",
+      "published_at": "2026-12-29T17:28",
       "category": "제품·기능",
-      "title": "클로드 오퍼스 5.6, 수학 문제 절반에 답을 거부…수학자들 반발",
-      "summary": "취리히연방공대 연구원이 수학 벤치마크 매스아레나로 클로드 오퍼스 5.6을 평가한 결과, 첫 25문제 중 10문제에서 안전장치가 작동했고 이튿날 전체 질문의 약 50%에 답변을 거부했다. 암호 해독을 막으려는 안전장치가 군론·그래프 이론·환론 등 암호학과 무관한 수학 연구까지 막은 것이다. 매스아레나가 공개한 11월 아카이브매스 평가에서 오퍼스 5.6 정답률은 55.10%로, 전작 오퍼스 5.5(76.53%)와 GPT-6.3 아스트라(95.92%)에 크게 못 미쳤다.",
-      "why": "AI가 답을 거부하는 장면은 누구나 이해할 수 있고, 최신 모델의 성능 순위가 안전장치 때문에 뒤집혔다는 반전이 있다.",
-      "hook": "최신 AI가 수학 문제를 절반이나 거부합니다.",
-      "scores": {
-        "화제성": 4,
-        "의외성": 5,
-        "대중성": 4,
-        "시각화 가능성": 3,
-        "일상생활 연관성": 3,
-        "정보 신뢰성": 5
-      },
-      "total": 24,
-      "metrics": {
-        "views": 6118,
-        "likes": 53,
-        "status": "확인",
-        "note": "연결한 유튜브 영상(Proof Checked 채널, 2026-12-23 게시)의 조회수·좋아요를 2026-12-30 확인. AI타임스 기사에는 수치 없음"
-      },
-      "article_url": "https://www.aitimes.com/news/articleView.html?idxno=218838",
-      "video_url": "https://www.youtube.com/watch?v=ARXsXYw5GJ4",
-      "official_url": null,
-      "verification": "verified",
-      "top3": false,
-      "script": null,
-      "scenes": null,
-      "cautions": "기사 공개일이 12월 24일로 72시간 밖이다. 매스아레나 점수는 벤치마크 측정값이며, 앤트로픽은 전체 세션에서 안전장치 작동 비율이 0.1% 미만이라고 추산했다. 수학자들의 반발은 개별 연구자 경험과 X 게시물에 기반한다."
-    },
-    {
-      "id": "2026-12-30-03",
-      "date": "2026-12-30",
-      "published_at": "2026-12-29T15:03",
-      "category": "사회 이슈",
-      "title": "AI 해킹에 은행 보안 예산 '무제한'…기술 개발 예산을 보안으로 돌린다",
-      "summary": "로이터가 28일 미국·유럽·중국 주요 은행들이 AI 해킹 대응에 보안 투자를 늘리고 있다고 보도했다. 미국 지역은행 키코프 CEO는 보안 책임자에게 '무제한 예산'을 준다고 했고, 뱅크오브아메리카는 연간 기술 예산 140억달러 중 10억달러를 사이버 보안에 쓴다고 밝혔다. 영국 금융감독청은 보안팀이 처리할 업무가 최소 3배 늘었다고 전했고, 중국에서는 AI 도구를 쓴 해커들이 결제업체 50여곳과 연결된 정산 계좌를 침해했다.",
-      "why": "돈과 시간, 조직의 대응을 숫자로 보여줄 수 있어 AI 위협이 실제 비용이 된다는 점을 설득력 있게 전달한다.",
-      "hook": "은행이 AI 해킹 때문에 개발 예산을 포기합니다.",
+      "title": "오픈AI 코덱스, 아이폰만으로 iOS 앱 만들고 미리보기까지",
+      "summary": "오픈AI가 28일 코덱스 클라우드에 iOS 앱 실시간 미리보기 기능을 도입했다고 밝혔다. 만들고 싶은 앱을 자연어로 설명하면 코덱스가 코드를 쓰고 비공개 링크를 만들며, 같은 계정으로 접속해 브라우저에서 앱을 직접 조작하고 대화로 수정을 요청할 수 있다. 시연에서는 스노보드 게임에 공중제비 동작을 추가해 아이폰에서 플레이했다. 다만 완성 앱을 기기에 설치하려면 여전히 맥과 X코드가 필요하고 앱스토어 배포는 지원되지 않는다.",
+      "why": "앱 개발에 맥이 필요하다는 오랜 진입 장벽이 스마트폰 하나로 무너지는 순간이라 일상 활용 체감이 크다. 시연 장면도 게임 플레이로 명확하게 시각화된다.",
+      "hook": "맥도, X코드도 없이 아이폰에서 앱을 만들고 바로 플레이합니다.",
       "scores": {
         "화제성": 4,
         "의외성": 4,
@@ -254,229 +178,260 @@
         "views": null,
         "likes": null,
         "status": "미확인",
-        "note": "로이터 보도를 인용한 기사로 조회수·좋아요 수치 없음"
+        "note": "AI타임스 기사에 조회수·좋아요 수치 없음"
       },
-      "article_url": "https://www.aitimes.com/news/articleView.html?idxno=218978",
+      "article_url": "https://www.aitimes.com/news/articleView.html?idxno=218955",
+      "video_url": null,
+      "official_url": null,
+      "verification": "verified",
+      "top3": false,
+      "cautions": "현재는 브라우저 미리보기 단계다. 실제 기기 설치와 앱스토어 배포는 여전히 맥과 X코드가 필요하다. 챗GPT 플러스·프로·비즈니스 요금제 대상이며, 안드로이드 미리보기와 테스트플라이트 배포는 예정 단계다."
+    },
+    {
+      "id": "2026-12-30-03",
+      "date": "2026-12-30",
+      "published_at": "2026-12-29T18:00",
+      "category": "사회 이슈",
+      "title": "앤트로픽, 클로드 앱에 숨겨진 기기 검사 모듈…논란에 중단·삭제",
+      "summary": "앤트로픽이 29일 클로드 데스크톱 앱에서 지난 15~27일 무료·프로·맥스·울트라 계정 10% 미만을 대상으로 기기 정보 수집 시험을 했다고 공개했다. 개발자 와일드 배리어블이 윈도우 버전에서 '엄버 핀치'라는 숨겨진 모듈을 찾아냈고, 이 모듈은 153차례 시스템 정보를 조회해 기기 식별번호·하드웨어 사양·네트워크 설정·열린 포트·가상머신 여부 등 136개 항목 보고서를 만들었다. 앤트로픽은 대화·문서·키 입력은 수집하지 않았고 가짜 계정 대량 생성과 재판매를 막기 위한 시험이었다고 해명하면서도, 필요한 범위를 넘는 코드가 포함돼 있었다는 점을 인정했다.",
+      "why": "사용자가 존재조차 알기 어려운 암호화 모듈이 서버 허가로 실행된다는 구조 자체가 개인정보 리터러시 토론거리다. 개발자 사과와 즉시 삭제라는 후속 조치까지 사건 흐름이 명확하다.",
+      "hook": "클로드 앱 안에, 사용자가 알아채기 어려운 기기 검사 모듈이 숨어 있었습니다.",
+      "scores": {
+        "화제성": 5,
+        "의외성": 4,
+        "대중성": 4,
+        "시각화 가능성": 3,
+        "일상생활 연관성": 4,
+        "정보 신뢰성": 4
+      },
+      "total": 24,
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "status": "미확인",
+        "note": "AI타임스 기사에 조회수·좋아요 수치 없음"
+      },
+      "article_url": "https://www.aitimes.com/news/articleView.html?idxno=218953",
       "video_url": null,
       "official_url": null,
       "verification": "verified",
       "top3": true,
-      "script": "은행이 AI 해킹 때문에 개발 예산을 포기합니다. 로이터가 28일 미국과 유럽, 중국의 주요 은행들이 AI 해킹에 대응하려고 보안 투자 계획을 다시 짰다고 보도했습니다. 미국 지역은행 키코프의 CEO는 보안 책임자에게 무제한 예산을 주고 있다며 그마저도 초과하고 있다고 말했습니다. 뱅크오브아메리카는 연간 기술 예산 140억달러 가운데 10억달러를 사이버 보안에 씁니다. AI에 쓰는 3달러 중 1달러는 보안과 책임 있는 AI 사용에 쓰는 구조입니다. 영국 금융감독청은 보안팀이 처리할 업무가 최소 3배로 늘었다고 했고, 중국에서는 AI 도구를 쓴 해커들이 결제업체 50여곳과 연결된 정산 계좌를 침해해 한 기업이 수백만위안 피해를 봤습니다. JP모건 CFO는 AI가 새 취약점을 만드는 게 아니라 더 많은 취약점을 찾아 연결하는 능력이 뛰어나다고 설명했습니다. 내 돈을 지키는 은행, AI 방어는 충분할까요?",
+      "script": "클로드 데스크톱 앱 안에서 숨겨진 기기 검사 모듈이 발견됐습니다. 앤트로픽은 지난 15일부터 27일까지 무료·프로·맥스·울트라 계정의 10% 미만을 대상으로 부정 이용 방지 시험을 했다고 29일 공개했습니다. 발단은 개발자 와일드 배리어블이 윈도우 버전을 분석하면서였습니다. 엄버 핀치라는 이 모듈은 153차례 시스템 정보를 조회해 136개 항목 보고서를 만들었습니다. 기기 고유 식별번호와 하드웨어 사양, 네트워크 설정, 열린 포트, 가상머신 사용 여부, 그리고 5초 동안 키보드와 마우스를 조작한 횟수까지 들여다봤습니다. 다만 실제 키 입력 내용이나 마우스 좌표를 기록한 증거는 발견되지 않았습니다. 이 모듈은 암호화된 파일로 앱에 들어 있었고 서버의 허가를 받아 실행되는 구조여서 이용자가 존재를 알아채기 어려웠습니다. 앤트로픽은 대화와 문서, 키 입력은 수집하지 않았고 가짜 계정 대량 생성과 재판매를 막기 위한 것이었다고 해명했습니다. 그러면서 필요 범위를 넘는 코드가 들어 있었다는 점은 인정했습니다. 개발자 애디 오스마니는 사과했고, 앤트로픽은 스마트폰 앱에서도 시험을 중단하고 수집한 데이터를 삭제하고 있습니다. 여러분은 이런 투명하지 않은 검사를 용납할 수 있다고 보시나요?",
       "scenes": [
         {
           "n": 1,
           "time": "0~3초",
-          "narration": "은행이 AI 해킹 때문에 개발 예산을 포기합니다.",
-          "caption": "은행이 개발 예산을 포기한다",
-          "visual": "9:16 세로 화면. 은행 금고 문 앞에 코드 입자가 쏟아지고, 금고 옆의 개발 프로젝트 카드가 꺼진다.",
-          "image_prompt": "3D Blender style render, vertical 9:16, a bank vault door with streams of glowing code particles striking it, a project card beside the vault switching off, dramatic teal and red lighting, clean minimal composition"
+          "narration": "클로드 데스크톱 앱 안에서 숨겨진 기기 검사 모듈이 발견됐습니다.",
+          "caption": "클로드 앱 속 숨겨진 기기 검사 모듈",
+          "visual": "데스크톱 앱 창 안쪽에 어두운 상자가 열리며 작은 회로 부품이 드러나는 장면.",
+          "image_prompt": "3D Blender style render, a desktop app window with a hidden panel sliding open to reveal a small dark circuit module inside, dim cyan light, clean minimal 3D look, vertical 9:16"
         },
         {
           "n": 2,
-          "time": "3~9초",
-          "narration": "로이터가 28일 미국과 유럽, 중국의 주요 은행들이 AI 해킹에 대응하려고 보안 투자 계획을 다시 짰다고 보도했습니다. 미국 지역은행 키코프의 CEO는 보안 책임자에게 무제한 예산을 주고 있다며 그마저도 초과하고 있다고 말했습니다.",
-          "caption": "키코프 CEO \"무제한 예산\"",
-          "visual": "세계 지도 위 미국·유럽·중국 은행 건물이 붉게 깜빡이고, 키코프 건물 위에 무한대 기호가 뜬 예산 카드가 놓인다.",
-          "image_prompt": "3D Blender style render, vertical 9:16, a stylized world map with bank buildings blinking red across the US, Europe and China, an infinity symbol on a floating budget card above one building, clean studio lighting"
+          "time": "3~11초",
+          "narration": "앤트로픽은 15일부터 27일까지 무료·프로·맥스·울트라 계정 10% 미만을 대상으로 부정 이용 방지 시험을 했다고 29일 공개했습니다. 발단은 개발자가 윈도우 버전을 분석하면서였습니다.",
+          "caption": "15~27일 · 계정 10% 미만 대상 시험 · 개발자 분석으로 드러남",
+          "visual": "계정 카드들이 작은 원 안에 모이고, 옆에서 개발자가 앱 파일을 확대경으로 들여다보는 장면.",
+          "image_prompt": "3D Blender style render, a cluster of account cards with only a small fraction highlighted, beside it a stylized developer holding a magnifying glass over an app file, dark studio, minimal 3D style, vertical 9:16"
         },
         {
           "n": 3,
-          "time": "9~15초",
-          "narration": "뱅크오브아메리카는 연간 기술 예산 140억달러 가운데 10억달러를 사이버 보안에 씁니다. AI에 쓰는 3달러 중 1달러는 보안과 책임 있는 AI 사용에 쓰는 구조입니다.",
-          "caption": "기술 예산 140억달러 중 보안 10억달러",
-          "visual": "커다란 동전 더미가 140억달러 막대를 채우고, 그중 10억달러 부분이 보안 방패로 옮겨진다. 동전 3개 중 1개가 방패로 바뀐다.",
-          "image_prompt": "3D Blender style render, vertical 9:16, stacks of glowing coins filling a bar labeled 14 billion dollars, a slice moving into a security shield, three coins with one turning into a shield, clean studio lighting"
+          "time": "11~19초",
+          "narration": "엄버 핀치라는 이 모듈은 153차례 시스템 정보를 조회해 136개 항목 보고서를 만들었습니다. 기기 식별번호와 하드웨어 사양, 네트워크 설정, 열린 포트, 가상머신 여부, 5초 동안 키보드와 마우스를 조작한 횟수까지 봤습니다.",
+          "caption": "153차례 조회 · 136개 항목 · 기기 식별번호·열린 포트·가상머신 여부",
+          "visual": "작은 보고서 서류가 136칸 격자로 펼쳐지고, 각 칸에 기기·포트·가상머신 아이콘이 찍히는 장면.",
+          "image_prompt": "3D Blender style render, a glowing report sheet unfolding into a 136 cell grid, each cell stamped with tiny device, port and virtual machine icons, dark background, cyan accents, minimal 3D infographic, vertical 9:16"
         },
         {
           "n": 4,
-          "time": "15~21초",
-          "narration": "영국 금융감독청은 보안팀이 처리할 업무가 최소 3배로 늘었다고 했고, 중국에서는 AI 도구를 쓴 해커들이 결제업체 50여곳과 연결된 정산 계좌를 침해해 한 기업이 수백만위안 피해를 봤습니다.",
-          "caption": "업무량 3배 · 결제업체 50여곳 침해",
-          "visual": "보안팀 책상 위 서류 더미가 3배로 불어나고, 옆 화면에 결제업체 50개 아이콘이 붉게 꺼지며 위안화 숫자가 흔들린다.",
-          "image_prompt": "3D Blender style render, vertical 9:16, a security desk with document piles tripling in height, a screen beside it showing fifty payment icons turning red, currency numbers flickering, tense lighting"
+          "time": "19~26초",
+          "narration": "다만 실제 키 입력 내용이나 마우스 좌표를 기록한 증거는 발견되지 않았습니다. 모듈은 암호화된 파일로 앱에 들어 있었고, 서버 허가를 받아 실행되는 구조여서 존재를 알아채기 어려웠습니다.",
+          "caption": "키 입력 내용은 미수집 · 암호화 파일 + 서버 허가 실행 구조",
+          "visual": "암호화된 자물쇠가 걸린 파일이 서버 문을 통해 열쇠를 받아야만 열리는 장면.",
+          "image_prompt": "3D Blender style render, a locked encrypted file box receiving a key from a distant server gate before it opens, subtle padlock glow, dark minimal environment, vertical 9:16"
         },
         {
           "n": 5,
-          "time": "21~27초",
-          "narration": "JP모건 CFO는 AI가 새 취약점을 만드는 게 아니라 더 많은 취약점을 찾아 연결하는 능력이 뛰어나다고 설명했습니다.",
-          "caption": "AI는 취약점을 '연결'한다",
-          "visual": "여러 개의 작은 균열들이 하나의 붉은 선으로 연결되어 큰 균열이 되는 애니메이션.",
-          "image_prompt": "3D Blender style render, vertical 9:16, several small glowing cracks in a wall linked by red lines into one large crack, symbolic network of weak points, dark background, clean studio lighting"
+          "time": "26~33초",
+          "narration": "앤트로픽은 대화와 문서, 키 입력은 수집하지 않았고 가짜 계정 대량 생성과 재판매를 막기 위한 것이었다고 해명했습니다. 그러면서 필요 범위를 넘는 코드가 있었다는 점은 인정했습니다.",
+          "caption": "취지는 부정 이용 방지 · 인정한 것은 범위를 넘는 코드",
+          "visual": "한쪽에는 가짜 계정 무더기, 다른 쪽에는 범위를 넘어선 커다란 코드 상자가 놓인 저울 장면.",
+          "image_prompt": "3D Blender style render, a balance scale with a pile of fake account tokens on one side and an oversized code crate on the other side tipping over, dark studio, minimal 3D style, vertical 9:16"
         },
         {
           "n": 6,
-          "time": "27~34초",
-          "narration": "내 돈을 지키는 은행, AI 방어는 충분할까요?",
-          "caption": "AI 방어는 충분할까?",
-          "visual": "은행 건물 앞에 방패 벽이 세워지고, 벽 앞에 작은 질문 표시가 깜빡인다.",
-          "image_prompt": "3D Blender style render, vertical 9:16, a bank building behind a glowing shield wall, a small blinking question mark in front of the wall, clean minimal studio lighting"
+          "time": "33~40초",
+          "narration": "개발자는 사과했고, 앤트로픽은 스마트폰 앱에서도 시험을 중단하고 수집한 데이터를 삭제하고 있습니다. 여러분은 이런 투명하지 않은 검사를 용납할 수 있다고 보시나요?",
+          "caption": "시험 중단·데이터 삭제 — 투명하지 않은 검사, 괜찮은가요?",
+          "visual": "데이터 조각들이 삭제 표시와 함께 사라지고, 그 옆에 물음표가 남는 장면.",
+          "image_prompt": "3D Blender style render, small data shards dissolving into particles next to a delete symbol, a glowing question mark remaining, dark minimal background, soft rim light, vertical 9:16"
         }
       ],
-      "cautions": "은행별 예산과 피해 규모는 로이터와 차이신 보도를 인용한 것이다. 키코프 CEO 발언은 골드만삭스 콘퍼런스 발언으로, 수치는 기업이 공개한 범위다. AI 해킹 피해가 모든 은행에서 확인된 것은 아니며, 기사에 나온 침해 사례는 중국 결제업체 관련이다."
+      "cautions": "앤트로픽 공식 발표와 개발자 분석을 종합한 기사 기준이다. 키 입력 내용을 수집했다는 주장은 확인되지 않았으므로 언급하지 않는다. 136개 항목 보고서가 모두 서버로 전송됐는지도 확인되지 않았다. 스파이웨어 같은 단정 표현은 피하고 시험 목적과 과도한 코드 범위라는 양면을 함께 전한다."
     },
     {
       "id": "2026-12-30-02",
       "date": "2026-12-30",
-      "published_at": "2026-12-29T16:45",
-      "category": "사회 이슈",
-      "title": "플레이스테이션 개인정보, AI 학습에 쓰인다…소니, 정책 바뀐 걸 3개월 뒤에 알렸다",
-      "summary": "소니가 플레이스테이션 이용자 개인정보를 AI·머신러닝 모델 개발과 학습에 활용할 수 있도록 글로벌 개인정보 보호정책을 개정했다. 새 정책은 9월 29일부터 적용됐지만 일부 이용자에게 안내 메일이 간 것은 12월 하순으로 약 3개월 뒤였다. AI 학습 활용만 따로 거부할 수 있는 설정은 없고, 어떤 정보가 어떤 모델에 쓰이는지도 밝히지 않았다.",
-      "why": "게임 콘솔을 쓰는 사람 대부분이 이미 해당되며, 정책 문구 한 줄이 AI 학습 권한으로 바뀌는 구조를 화면으로 설명하기 쉽다. 해외에서 관련 영상이 40만 회 넘게 재생되며 반응이 크다.",
-      "hook": "내 게임 기록이 AI 학습 데이터가 됐습니다.",
-      "scores": {
-        "화제성": 5,
-        "의외성": 4,
-        "대중성": 5,
-        "시각화 가능성": 3,
-        "일상생활 연관성": 5,
-        "정보 신뢰성": 4
-      },
-      "total": 26,
-      "metrics": {
-        "views": 402403,
-        "likes": 10178,
-        "status": "확인",
-        "note": "연결한 유튜브 영상(루이스 로스만 채널, 2026-12-26 게시)의 조회수·좋아요를 2026-12-30 확인. AI타임스 기사에는 수치 없음"
-      },
-      "article_url": "https://www.aitimes.com/news/articleView.html?idxno=218987",
-      "video_url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
-      "official_url": "https://www.playstation.com/en-us/legal/privacy-policy/",
-      "verification": "verified",
-      "top3": true,
-      "script": "내 게임 기록이 AI 학습 데이터가 됐습니다. 소니가 플레이스테이션 이용자의 개인정보를 AI 모델 개발과 학습에 활용할 수 있도록 글로벌 개인정보 보호정책을 바꿨습니다. 새 정책은 9월 29일부터 적용됐는데, 일부 이용자가 변경 안내 메일을 받은 건 12월 하순, 시행 3개월 뒤였습니다. 수집 대상에는 게임 플레이 영상과 게임 안 행동, 점수와 순위, 이용 시간, 기기 정보가 들어갑니다. 그런데 어떤 정보가 AI 학습에 쓰이고 어떤 모델을 만드는지는 밝히지 않았습니다. 맞춤형 광고나 기기 데이터 수집은 설정에서 거부할 수 있지만, AI 학습 활용을 따로 거부하는 항목은 없습니다. 소니는 이용자가 별도로 취할 조치는 없다고 안내했습니다. 해외에서는 이 정책을 다룬 영상이 40만 회 넘게 재생됐습니다. 내 게임 기록, AI 학습에 써도 괜찮을까요?",
-      "scenes": [
-        {
-          "n": 1,
-          "time": "0~3초",
-          "narration": "내 게임 기록이 AI 학습 데이터가 됐습니다.",
-          "caption": "내 게임 기록 = AI 학습 데이터?",
-          "visual": "9:16 세로 화면. 어두운 방에서 게임 패드를 쥔 손과 컨트롤러가 빛나고, 컨트롤러에서 흘러나온 데이터 입자들이 거대한 AI 모델 실린더로 빨려 들어간다.",
-          "image_prompt": "3D Blender style render, vertical 9:16, a glowing game controller on a dark desk with data particles streaming out of it into a tall glowing AI model cylinder, moody teal lighting, clean minimal composition"
-        },
-        {
-          "n": 2,
-          "time": "3~9초",
-          "narration": "소니가 플레이스테이션 이용자의 개인정보를 AI 모델 개발과 학습에 활용할 수 있도록 글로벌 개인정보 보호정책을 바꿨습니다. 새 정책은 9월 29일부터 적용됐는데, 일부 이용자가 변경 안내 메일을 받은 건 12월 하순, 시행 3개월 뒤였습니다.",
-          "caption": "9월 29일 시행 · 안내는 12월 하순",
-          "visual": "긴 정책 문서 두루마리가 펼쳐지고, 한 줄에 형광 표시가 된다. 옆의 달력에서 9월 29일에서 12월 하순까지 3개월 간격이 점선으로 이어진다.",
-          "image_prompt": "3D Blender style render, vertical 9:16, an unrolled policy document scroll with one line highlighted, a floating calendar beside it with a dashed line spanning three months from September 29 to late December, clean studio lighting"
-        },
-        {
-          "n": 3,
-          "time": "9~15초",
-          "narration": "수집 대상에는 게임 플레이 영상과 게임 안 행동, 점수와 순위, 이용 시간, 기기 정보가 들어갑니다. 그런데 어떤 정보가 AI 학습에 쓰이고 어떤 모델을 만드는지는 밝히지 않았습니다.",
-          "caption": "수집 항목 5가지, 학습 대상은 비공개",
-          "visual": "플레이 영상, 행동 기록, 점수판, 시계, 기기 카드가 하나씩 떠올라 원형으로 배열된다. 가운데 물음표 상자가 나타나며 어두워진다.",
-          "image_prompt": "3D Blender style render, vertical 9:16, five floating icon cards showing gameplay footage, action log, scoreboard, clock and console device arranged in a circle, a dark question mark box in the center, clean minimal studio lighting"
-        },
-        {
-          "n": 4,
-          "time": "15~22초",
-          "narration": "맞춤형 광고나 기기 데이터 수집은 설정에서 거부할 수 있지만, AI 학습 활용을 따로 거부하는 항목은 없습니다. 소니는 이용자가 별도로 취할 조치는 없다고 안내했습니다.",
-          "caption": "거부 항목 없음",
-          "visual": "설정 스위치 목록이 세로로 놓인다. 광고와 기기 데이터 스위치는 꺼져 있고, 맨 아래 AI 학습 스위치는 아예 없어서 빈 자리만 깜빡인다.",
-          "image_prompt": "3D Blender style render, vertical 9:16, a vertical list of toggle switches, two switches turned off, an empty blinking slot at the bottom where a missing switch would be, dark UI style, clean studio lighting"
-        },
-        {
-          "n": 5,
-          "time": "22~28초",
-          "narration": "해외에서는 이 정책을 다룬 영상이 40만 회 넘게 재생됐습니다.",
-          "caption": "관련 영상 40만 회 재생",
-          "visual": "커다란 재생 버튼과 숫자 카운터가 40만까지 올라간다. 뒤로 댓글 풍선들이 쏟아진다.",
-          "image_prompt": "3D Blender style render, vertical 9:16, a large glowing play button with a view counter climbing past 400000, comment bubbles bursting behind it, energetic lighting, minimal composition"
-        },
-        {
-          "n": 6,
-          "time": "28~34초",
-          "narration": "내 게임 기록, AI 학습에 써도 괜찮을까요?",
-          "caption": "당신의 선택은?",
-          "visual": "게임 패드와 AI 실린더가 저울 양쪽에 놓여 균형을 다툰다. 마지막에 질문 문구가 화면에 남는다.",
-          "image_prompt": "3D Blender style render, vertical 9:16, a balance scale holding a game controller on one side and a glowing AI cylinder on the other, closing question text overlay, clean minimal studio lighting"
-        }
-      ],
-      "cautions": "소니는 정책 변경에 따라 이용자가 별도로 해야 할 조치는 없다고 안내했다. 플레이스테이션 한국 홈페이지의 개인정보 처리방침은 5월 개정본으로 AI 학습 조항이 명시돼 있지 않아, 국내 적용 방식은 추가 확인이 필요하다. 어떤 정보가 어떤 AI 모델에 쓰이는지는 공개되지 않았다. 유튜브 조회수·좋아요는 2026-12-30 확인값이며 이후 달라질 수 있다."
-    },
-    {
-      "id": "2026-12-30-01",
-      "date": "2026-12-30",
       "published_at": "2026-12-29T17:06",
       "category": "실험·시연",
-      "title": "샤오미, 영상 보며 3D 공간을 실시간으로 그리는 40억 모델 '유스페이스' 공개",
-      "summary": "샤오미와 화중과학기술대 연구진이 24일 영상 속 3D 공간 재구성과 공간 추론을 하나로 합친 멀티모달 모델 '유스페이스'를 공개했다. 알리바바 큐원3.5를 기반으로 40억·90억 매개변수 버전을 만들었고, H100 GPU 한 대에서 프레임당 약 33밀리초, 초당 약 30프레임을 처리한다. 40억 모델은 VSI-벤치에서 74.2점으로 비교 모델 중 가장 높았고, 질문에 답할 적절한 시점을 고르는 정확도는 96.1%였다.",
-      "why": "한 장면만으로 공간을 3D로 재구성하는 과정을 시각적으로 보여줄 수 있고, 로봇·AR·자율주행으로 이어지는 활용 범위가 넓어 시리즈로 만들기 좋다.",
-      "hook": "영상만 보고 방 안의 거리와 방향을 맞힙니다.",
+      "title": "샤오미, 영상만 보고 3D 공간을 실시간으로 읽는 40억 모델 '유스페이스' 공개",
+      "summary": "샤오미와 화중과학기술대 공동 연구진이 24일 아카이브에 영상 속 3D 공간 재구성과 공간 추론을 하나의 모델로 합친 멀티모달 AI '유스페이스'를 공개했다. 알리바바 큐원3.5를 기반으로 40억·90억 매개변수 버전을 만들었고, 40억 모델은 엔비디아 H100 한 대에서 프레임당 약 33밀리초, 초당 30프레임을 처리해 기존 스트림3D-VLM보다 4.7~5.7배 빠르다. VSI-벤치에서 74.2점으로 비교 모델 중 가장 높았고 답할 시점 판단 정확도는 96.1%였다. 코드와 가중치는 깃허브에 공개됐다.",
+      "why": "별도 3D 재구성 시스템 없이 카메라가 움직이는 영상에서 사라진 물체의 방향까지 맞히는 시연은 시각화가 뛰어나고, 로봇·스마트 안경·AR로 이어지는 활용 폭이 크다.",
+      "hook": "영상만 보고 방 안의 3D 지도를 실시간으로 그리는 40억 매개변수 AI가 나왔습니다.",
       "scores": {
         "화제성": 4,
         "의외성": 5,
         "대중성": 4,
         "시각화 가능성": 5,
-        "일상생활 연관성": 4,
+        "일상생활 연관성": 3,
         "정보 신뢰성": 4
       },
-      "total": 26,
+      "total": 25,
       "metrics": {
         "views": null,
         "likes": null,
         "status": "미확인",
-        "note": "AI타임스 기사·공개 페이지에 조회수·좋아요 수치 없음"
+        "note": "AI타임스 기사에 조회수·좋아요 수치 없음"
       },
       "article_url": "https://www.aitimes.com/news/articleView.html?idxno=218979",
       "video_url": null,
-      "official_url": "https://github.com/H-EmbodVis/Uspace",
+      "official_url": null,
       "verification": "verified",
       "top3": true,
-      "script": "영상만 보고 방 안의 거리와 방향을 맞힙니다. 샤오미와 화중과학기술대 연구진이 24일, 영상 속 3D 공간 재구성과 공간 추론을 하나로 합친 모델 유스페이스를 공개했습니다. 알리바바 큐원3.5를 기반으로 만든 40억 매개변수 모델은 엔비디아 H100 GPU 한 대에서 프레임당 약 33밀리초, 초당 약 30프레임을 처리합니다. 별도의 3D 재구성 모델을 붙인 기존 방식보다 4.7배에서 5.7배 빠릅니다. 시연에서 카메라는 방 안을 움직이며 물체의 위치와 거리를 파악했고, 8초 동안 이동한 거리는 물론 화면에서 이미 사라진 화이트보드가 어느 방향에 있는지도 맞혔습니다. 질문에 답할 물체가 아직 영상에 없으면 답을 미루고 기다리기도 합니다. VSI-벤치 점수는 74.2점, 답변 시점 정확도는 96.1%입니다. 다만 영상이 길어질수록 메모리 사용량이 늘고, 시점이 크게 바뀌면 정확도가 떨어집니다. 카메라 하나로 공간을 이해하는 로봇과 안경, 언제쯤 일상이 될까요?",
+      "script": "영상을 보는 것만으로 방 안의 3D 지도를 실시간으로 그리는 AI가 나왔습니다. 샤오미와 화중과학기술대 공동 연구진이 24일 공개한 유스페이스입니다. 기존에는 3D 공간을 재구성하는 모델과 이를 해석하는 멀티모달 AI를 따로 붙여 써야 했는데, 연구진은 이 둘을 하나로 합쳤습니다. 알리바바 큐원3.5를 기반으로 40억, 90억 매개변수 버전을 만들었고, 40억 모델은 엔비디아 H100 한 대에서 프레임당 약 33밀리초, 초당 30프레임을 처리합니다. 기존 방식보다 4.7에서 5.7배 빠릅니다. 시연에서는 카메라가 방을 움직여 촬영하는 동안 물체의 위치와 거리를 파악했고, 지난 8초 동안 카메라가 이동한 거리는 물론 화면에서 이미 사라진 화이트보드가 어느 방향에 있는지도 맞혔습니다. 답할 정보가 아직 영상에 나오지 않았을 때는 임의로 답하지 않고 기다립니다. 공간 추론 벤치마크 VSI-벤치에서 40억 모델이 74.2점으로 가장 높았고, 답할 시점을 고르는 정확도는 96.1%였습니다. 다만 영상이 길어질수록 메모리 사용량이 늘고, 카메라 시점이 크게 바뀌면 정확도가 떨어지는 한계도 남아 있습니다. 코드와 가중치는 깃허브에 공개됐습니다. 로봇이나 스마트 안경이 이렇게 방을 읽는다면 어떤 일이 가능할까요?",
       "scenes": [
         {
           "n": 1,
           "time": "0~3초",
-          "narration": "영상만 보고 방 안의 거리와 방향을 맞힙니다.",
-          "caption": "영상만으로 3D 공간",
-          "visual": "9:16 세로 화면. 카메라가 거실을 천천히 지나가고, 지나간 자리의 가구 위로 파란 3D 와이어프레임 메시가 실시간으로 자라난다. 물체 옆에 거리 숫자가 떠다닌다.",
-          "image_prompt": "3D Blender style render, vertical 9:16 composition, a camera gliding through a modern living room while a glowing blue 3D wireframe mesh grows over the furniture in real time, floating distance numbers beside objects, soft studio lighting, clean minimal look"
+          "narration": "영상만 보고 방 안의 3D 지도를 실시간으로 그리는 40억 매개변수 AI가 나왔습니다.",
+          "caption": "영상만 보고 3D 지도를 실시간으로 그리는 AI",
+          "visual": "방 안을 비추는 카메라 렌즈에서 3D 격자 지도가 실시간으로 뻗어 나가는 장면.",
+          "image_prompt": "3D Blender style render, a camera lens sweeping a living room while a glowing 3D wireframe map grows out of it in real time, cyan grid lines, dark minimal studio, vertical 9:16"
         },
         {
           "n": 2,
-          "time": "3~8초",
-          "narration": "샤오미와 화중과학기술대 연구진이 24일, 영상 속 3D 공간 재구성과 공간 추론을 하나로 합친 모델 유스페이스를 공개했습니다.",
-          "caption": "샤오미·화중과기대 '유스페이스'",
-          "visual": "밤빛 캠퍼스 건물과 두 회사 로고 카드가 좌우에 떠오르고, 중앙에 USPACE 이름 카드가 놓인다.",
-          "image_prompt": "3D Blender style render, vertical 9:16, stylized university research building at dusk with two floating logo cards left and right, a bold USPACE name card in the center, soft volumetric light, minimal composition"
+          "time": "3~10초",
+          "narration": "샤오미와 화중과학기술대 공동 연구진이 24일 공개한 유스페이스입니다. 3D 재구성 모델과 멀티모달 AI를 따로 붙이던 것을 하나로 합쳤습니다.",
+          "caption": "샤오미 × 화중과학기술대 '유스페이스' — 두 모델을 하나로",
+          "visual": "두 개의 서로 다른 기계 부품이 하나의 매끈한 구체로 합쳐지는 장면, 옆에 작은 3D 격자가 함께 붙는다.",
+          "image_prompt": "3D Blender style render, two separate mechanical modules merging into one smooth glowing sphere with a small 3D grid attached, clean dark background, soft teal light, minimal 3D look, vertical 9:16"
         },
         {
           "n": 3,
-          "time": "8~14초",
-          "narration": "알리바바 큐원3.5를 기반으로 만든 40억 매개변수 모델은 엔비디아 H100 GPU 한 대에서 프레임당 약 33밀리초, 초당 약 30프레임을 처리합니다.",
-          "caption": "H100 1장 · 프레임당 33ms",
-          "visual": "GPU 카드 한 장 위로 영상 프레임들이 빠르게 지나가고, 카운터가 초당 30프레임까지 올라간다. 타이머가 33ms에서 멈춘다.",
-          "image_prompt": "3D Blender style render, vertical 9:16, a single graphics card with video frames streaming through it, a counter rising to 30 frames per second, a stopwatch frozen at 33ms, cool blue and teal palette, minimal studio scene"
+          "time": "10~18초",
+          "narration": "알리바바 큐원3.5를 기반으로 40억, 90억 매개변수 버전을 만들었고, 40억 모델은 H100 한 대에서 프레임당 약 33밀리초, 초당 30프레임을 처리합니다. 기존 방식보다 4.7에서 5.7배 빠릅니다.",
+          "caption": "40억 모델 · 프레임당 33ms · 초당 30프레임 · 최대 5.7배 빠름",
+          "visual": "GPU 칩 위를 프레임 카드가 빠르게 지나가고, 속도계 바늘이 기존 대비 4.7~5.7배 지점까지 올라가는 장면.",
+          "image_prompt": "3D Blender style render, a GPU chip with video frame cards streaming across it, a speedometer needle swinging to a high mark labeled with a 5x multiplier, orange and cyan glow, minimal 3D infographic, vertical 9:16"
         },
         {
           "n": 4,
-          "time": "14~20초",
-          "narration": "별도의 3D 재구성 모델을 붙인 기존 방식보다 4.7배에서 5.7배 빠릅니다. 시연에서 카메라는 방 안을 움직이며 물체의 위치와 거리를 파악했고, 8초 동안 이동한 거리는 물론 화면에서 이미 사라진 화이트보드가 어느 방향에 있는지도 맞혔습니다.",
-          "caption": "기존 대비 4.7~5.7배 빠름",
-          "visual": "두 개의 파이프라인이 나란히 달리는 경주 장면. 왼쪽 단일 모델이 먼저 결승선을 통과한다. 이어 방 안을 돌던 카메라가 멈추고, 화면 밖 사라진 화이트보드 방향을 가리키는 화살표가 뜬다.",
-          "image_prompt": "3D Blender style render, vertical 9:16, two glowing pipeline lanes racing side by side, the left single-model lane clearly winning, then a room walkthrough with an arrow pointing toward an off-screen whiteboard, energetic clean studio lighting"
+          "time": "18~27초",
+          "narration": "시연에서는 카메라가 방을 움직여 촬영하는 동안 물체의 위치와 거리를 파악했고, 지난 8초 동안 카메라가 이동한 거리는 물론 화면에서 이미 사라진 화이트보드가 어느 방향에 있는지도 맞혔습니다.",
+          "caption": "8초 이동 거리 파악 · 화면에서 사라진 화이트보드 방향까지 맞힘",
+          "visual": "카메라가 방을 한 바퀴 돌고, 화면 밖으로 나간 화이트보드의 위치가 점선 화살표로 되살아나는 장면.",
+          "image_prompt": "3D Blender style render, a small camera orbiting a room, a whiteboard that left the frame reappearing as a dotted outline with a directional arrow pointing to where it is, glowing path line showing 8 seconds of travel, minimal 3D style, vertical 9:16"
         },
         {
           "n": 5,
-          "time": "20~26초",
-          "narration": "질문에 답할 물체가 아직 영상에 없으면 답을 미루고 기다리기도 합니다. VSI-벤치 점수는 74.2점, 답변 시점 정확도는 96.1%입니다.",
-          "caption": "VSI-벤치 74.2 · 시점 정확도 96.1%",
-          "visual": "질문 말풍선이 잠시 대기 상태로 깜빡이고, 문이 열리며 물체가 등장하자 말풍선에 답이 채워진다. 옆의 점수 막대가 74.2와 96.1까지 올라간다.",
-          "image_prompt": "3D Blender style render, vertical 9:16, a floating question bubble waiting above a doorway, an object appears and the bubble fills with an answer, score bars rising to 74.2 and 96.1 beside it, soft cyan glow, minimal studio scene"
+          "time": "27~34초",
+          "narration": "VSI-벤치에서 40억 모델이 74.2점으로 가장 높았고, 답할 시점을 고르는 정확도는 96.1%였습니다. 다만 영상이 길어질수록 메모리가 늘고, 시점이 크게 바뀌면 정확도가 떨어지는 한계도 남아 있습니다.",
+          "caption": "VSI-벤치 74.2점 · 시점 판단 96.1% · 장시간 메모리 증가는 한계",
+          "visual": "점수판에 74.2가 떠오르고, 옆에서 메모리 게이지가 길어지는 영상 필름과 함께 상승하는 장면.",
+          "image_prompt": "3D Blender style render, a floating score board showing 74.2 with a confidence gauge at 96 percent, beside it a long film strip making a memory bar rise, subtle warning glow, minimal 3D infographic, vertical 9:16"
         },
         {
           "n": 6,
-          "time": "26~34초",
-          "narration": "다만 영상이 길어질수록 메모리 사용량이 늘고, 시점이 크게 바뀌면 정확도가 떨어집니다. 카메라 하나로 공간을 이해하는 로봇과 안경, 언제쯤 일상이 될까요?",
-          "caption": "로봇·AR 다음 단계는?",
-          "visual": "메모리 게이지가 천천히 차오르고, 그 옆에 로봇 한 대와 AR 안경이 받침대 위에 놓인다. 마지막에 질문 문구가 화면에 남는다.",
-          "image_prompt": "3D Blender style render, vertical 9:16, a memory gauge slowly filling beside a small robot and a pair of AR glasses on a pedestal, closing question text overlay, clean minimal studio lighting, warm and cool contrast"
+          "time": "34~40초",
+          "narration": "코드와 가중치는 깃허브에 공개됐습니다. 로봇이나 스마트 안경이 이렇게 방을 읽는다면 어떤 일이 가능할까요?",
+          "caption": "깃허브에 공개 — 방을 읽는 로봇·안경이 가능하게 할 일은?",
+          "visual": "안경을 쓴 로봇이 방을 둘러보고, 시야 위로 물체 거리 표시가 겹쳐 뜨는 장면.",
+          "image_prompt": "3D Blender style render, a stylized robot wearing smart glasses scanning a room with distance labels floating over furniture, clean dark environment, soft cyan highlights, vertical 9:16"
         }
       ],
-      "cautions": "수치는 연구진이 공개한 arXiv 논문과 자체 벤치마크 기준이다. 33밀리초는 H100 GPU 한 대 조건이며, 논문은 긴 영상에서 메모리 사용량이 늘고 카메라 시점이 크게 바뀌면 정확한 공간 재구성이 어렵다고 밝혔다. 깃허브에 공개된 코드에 비상업(CC BY-NC) 라이선스 부품이 포함돼 있다는 외부 분석이 있으니 상업적 이용 가능성을 단정하지 말 것."
+      "cautions": "수치는 논문(아카이브)과 AI타임스 기사에 공개된 자체 평가 결과다. 벤치마크 점수는 연구진이 고른 비교 대상 기준이므로 일반 성능으로 단정하지 않는다. 완전한 3D 재구성이 아니라 실시간 공간 추론 수준이며, 장시간 영상에서 메모리가 늘고 시점 변화에 약하다는 한계를 함께 언급한다."
+    },
+    {
+      "id": "2026-12-30-01",
+      "date": "2026-12-30",
+      "published_at": "2026-12-29T16:27",
+      "category": "일상 활용",
+      "title": "환불·해지 대신 걸어주는 AI…포기하지 않고 다시 전화한다",
+      "summary": "블룸버그가 28일 개인용 AI 에이전트가 기업 고객센터에 직접 전화·채팅으로 환불, 구독 해지, 요금 협상을 요구하는 사례가 늘고 있다고 보도했다. 고객 상담 AI 기업 크레스타가 4주간 570만 건의 상담을 분석한 결과 AI가 시작한 문의는 전화의 최소 0.08%, 채팅의 최소 0.8%였지만 조사 기간 전화 문의는 2배, 채팅은 37% 증가했다. 전화에서 스스로 AI라고 밝힌 비율은 9%에 그쳤고, 신원 확인 단계에 도달한 AI 전화의 28%는 인증을 통과하지 못했으며 처음 요청한 업무를 끝까지 처리한 비율은 절반 수준이었다.",
+      "why": "해지 절차를 복잡하게 만들어 고객이 포기하도록 설계해온 기업의 관행이, 지치지 않는 AI 앞에서 뒤집히는 역설이 시각적으로도 이야기로도 강하다. 상담원이 겪는 혼란과 부담이라는 새로운 노동 이슈까지 한 화면에 담긴다.",
+      "hook": "기업이 해지 절차를 복잡하게 만들어 둔 이유가, 이제는 통하지 않습니다.",
+      "scores": {
+        "화제성": 4,
+        "의외성": 5,
+        "대중성": 5,
+        "시각화 가능성": 4,
+        "일상생활 연관성": 5,
+        "정보 신뢰성": 4
+      },
+      "total": 27,
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "status": "미확인",
+        "note": "AI타임스 기사에 조회수·좋아요 수치 없음"
+      },
+      "article_url": "https://www.aitimes.com/news/articleView.html?idxno=218982",
+      "video_url": null,
+      "official_url": null,
+      "verification": "verified",
+      "top3": true,
+      "script": "환불과 구독 해지, 요금 협상을 대신 해주는 개인용 AI가 고객센터에 전화를 걸기 시작했습니다. 블룸버그가 28일 보도한 내용입니다. 고객 상담 AI 기업 크레스타가 4주 동안 570만 건의 상담을 분석했더니, AI가 시작한 문의는 전체 전화의 최소 0.08%, 채팅의 최소 0.8%였습니다. 비중은 아직 작지만 조사 기간 동안 전화 문의는 2배, 채팅 문의는 37% 늘었습니다. 상담원 입장에서는 상대가 AI인지 사람인지부터 헷갈립니다. 전화에서 스스로 AI라고 밝힌 비율은 9%, 채팅도 30%에 그쳤습니다. 신원 확인 단계까지 간 AI 전화 중 28%는 그 절차를 통과하지 못했고, 처음 요청한 일을 끝까지 처리한 비율은 절반 수준이었습니다. 그런데도 AI는 포기하지 않습니다. 실패하면 다시 걸고, 채팅을 새로 시작하고, 여러 상담원에게 동시에 묻기도 합니다. 기업들이 해지 절차를 일부러 복잡하게 만들어 둔 이유가 이제는 통하지 않는다는 뜻입니다. 지친 쪽은 고객이 아니라 상담원이 됐습니다. 여러분은 AI가 대신 항의해 주는 서비스, 써보고 싶으신가요?",
+      "scenes": [
+        {
+          "n": 1,
+          "time": "0~3초",
+          "narration": "환불과 해지, 요금 협상을 대신 해주는 AI가 고객센터에 전화를 걸기 시작했습니다.",
+          "caption": "환불·해지 대신 거는 AI가 등장했다",
+          "visual": "작은 로봇이 스마트폰을 들고 전화를 거는 장면, 뒤로 고객센터 대기열 번호판이 켜진다.",
+          "image_prompt": "3D Blender style render, a small stylized robot holding a smartphone making a call, behind it a glowing call-center queue board with rising numbers, dark teal studio lighting, clean minimal composition, vertical 9:16"
+        },
+        {
+          "n": 2,
+          "time": "3~10초",
+          "narration": "크레스타가 4주 동안 570만 건의 상담을 분석했더니, AI가 시작한 문의는 전화의 최소 0.08%, 채팅의 최소 0.8%였습니다. 조사 기간 전화 문의는 2배, 채팅 문의는 37% 늘었습니다.",
+          "caption": "570만 건 분석 · AI 문의 전화 0.08% · 채팅 0.8% → 전화 2배·채팅 37% 증가",
+          "visual": "570만 건을 뜻하는 작은 메시지 블록 더미가 쌓이고, 그 위로 두 개의 막대 그래프가 위로 솟는 장면.",
+          "image_prompt": "3D Blender style render, a huge pile of small glowing message blocks on a dark floor, two simple bar charts rising beside it with upward arrows, orange and cyan accents, minimal 3D infographic look, vertical 9:16"
+        },
+        {
+          "n": 3,
+          "time": "10~19초",
+          "narration": "상담원 입장에서는 상대가 AI인지 사람인지부터 헷갈립니다. 전화에서 스스로 AI라고 밝힌 비율은 9%, 채팅도 30%에 그쳤습니다. 신원 확인 단계까지 간 AI 전화 중 28%는 절차를 통과하지 못했고, 처음 요청한 일을 끝까지 처리한 비율은 절반 수준이었습니다.",
+          "caption": "AI라고 밝힌 비율 전화 9%·채팅 30% · 인증 실패 28% · 완전 처리 절반",
+          "visual": "헤드셋을 쓴 상담원이 모니터 앞에서 고개를 갸웃하며, 화면 안 통화 상대가 사람과 로봇 실루엣 사이에서 흔들리는 장면.",
+          "image_prompt": "3D Blender style render, a stylized human support agent with a headset tilting head in front of a monitor, on the screen a caller silhouette flickering between human and robot shapes, three small percentage tags floating, soft cool light, minimal 3D style, vertical 9:16"
+        },
+        {
+          "n": 4,
+          "time": "19~27초",
+          "narration": "그런데도 AI는 포기하지 않습니다. 실패하면 다시 걸고, 채팅을 새로 시작하고, 여러 상담원에게 동시에 묻기도 합니다.",
+          "caption": "실패해도 다시 전화 · 새 채팅 · 동시 문의",
+          "visual": "여러 갈래의 통화 선이 동시에 뻗어 나가고, 로봇이 지치지 않고 반복해서 수화기를 다시 드는 장면.",
+          "image_prompt": "3D Blender style render, a robot repeatedly lifting a phone receiver while multiple glowing call lines branch out simultaneously to several desks, tireless loop visual, dark background with cyan glow, minimal 3D look, vertical 9:16"
+        },
+        {
+          "n": 5,
+          "time": "27~34초",
+          "narration": "기업들이 해지 절차를 일부러 복잡하게 만들어 둔 이유가 이제는 통하지 않는다는 뜻입니다. 지친 쪽은 고객이 아니라 상담원이 됐습니다.",
+          "caption": "복잡한 해지 절차의 역설 — 지친 쪽은 상담원",
+          "visual": "미로처럼 꼬인 해지 절차도 위를 로봇이 곧게 가로지르고, 미로 끝에서 상담원이 서류 더미에 파묻히는 장면.",
+          "image_prompt": "3D Blender style render, a tangled maze of glowing forms representing cancellation steps, a small robot walking straight across it while a stylized human agent sits buried in paper stacks at the exit, dramatic contrast lighting, minimal 3D style, vertical 9:16"
+        },
+        {
+          "n": 6,
+          "time": "34~40초",
+          "narration": "여러분은 AI가 대신 항의해 주는 서비스, 써보고 싶으신가요?",
+          "caption": "AI가 대신 항의해 주는 서비스 — 써보고 싶나요?",
+          "visual": "스마트폰 화면에 '대신 항의하기' 버튼이 떠오르고, 화면 앞에 물음표가 함께 서는 장면.",
+          "image_prompt": "3D Blender style render, a floating smartphone screen showing a single large button, a glowing question mark standing beside it, dark minimal studio setting, soft rim light, vertical 9:16"
+        }
+      ],
+      "cautions": "블룸버그 보도를 인용한 AI타임스 기사 기준이다. 크레스타 조사의 AI 문의 비율은 추정치(최소값)이고 전체 상담의 1% 미만이다. AI 에이전트가 실제로 결제·해지를 성사시켰다는 주장이 아니라 문의량 통계이므로, AI가 기업을 이겼다는 식 과장은 피한다."
     },
     {
       "id": "2026-12-29-10",
