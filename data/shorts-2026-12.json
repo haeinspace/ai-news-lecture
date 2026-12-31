@@ -4442,5 +4442,406 @@
     "verification": "unverified_but_fun",
     "top3": false,
     "cautions": "X의 앱 분석가 관측에 근거한 미공식 정보이며 오픈AI·스포티파이 모두 발표하지 않았다. 출시 시점과 유료 구독자 한정 여부도 미공개다. 기능이 확정된 것처럼 말하지 않는다."
+  },
+  {
+    "id": "2026-12-31-01",
+    "date": "2026-12-31",
+    "published_at": "2026-12-30T18:20",
+    "category": "실험·시연",
+    "title": "닷새에 2000달러로 만든 103분 '귀멸의 칼날'…1700만 조회 뒤 삭제",
+    "summary": "개인 창작자가 AI 도구로 닷새, 약 2000달러를 들여 만든 103분짜리 팬 영상이 X에서 1700만회 넘는 조회수를 기록한 뒤 삭제됐다. 아직 공식 애니메이션으로 나오지 않은 원작 최종장을 구현한 영상이다. 귀멸의 칼날 애니메이션 제작에 참여한 애니플렉스의 모회사인 소니뮤직엔터테인먼트재팬(SMEJ)이 28일 저작권 침해를 이유로 유튜브에 삭제를 요청했고, X에서도 저작권자 신고로 차단됐다.",
+    "why": "5일·2000달러와 103분·1700만 조회라는 숫자 대비가 정면으로 뒤집힌 사례라 첫 문장부터 눈에 박힌다. AI 제작 속도와 저작권 규제가 부딪힌 지점이 한 장면에 담긴다.",
+    "hook": "다섯 날, 이천 달러. 그렇게 만든 103분짜리 애니메이션이 천칠백만 번 재생됐습니다.",
+    "scores": {
+      "화제성": 5,
+      "의외성": 4,
+      "대중성": 5,
+      "시각화 가능성": 5,
+      "일상생활 연관성": 4,
+      "정보 신뢰성": 4
+    },
+    "total": 27,
+    "metrics": {
+      "views": null,
+      "likes": null,
+      "status": "미확인",
+      "note": "AI타임스 기사에 1700만회 이상 조회로 보도됐으나 원 게시물은 삭제돼 직접 확인 불가, 좋아요 수치 없음"
+    },
+    "article_url": "https://www.aitimes.com/news/articleView.html?idxno=218999",
+    "video_url": null,
+    "official_url": null,
+    "verification": "verified",
+    "top3": true,
+    "script": "다섯 날, 이천 달러. 그렇게 만든 103분짜리 애니메이션이 천칠백만 번 재생됐습니다. 개인 창작자가 AI 도구로 닷새 동안 약 2000달러를 들여 만든 팬 영상입니다. 아직 공식 애니메이션으로 나오지 않은 원작 최종장을 영상으로 구현했습니다. 길이가 103분이니 영화 한 편 분량이고, 걸린 시간은 일주일도 안 됩니다. 이 영상은 X에서 1700만회가 넘는 조회수를 기록했습니다. 그런데 28일, 원작 애니메이션 제작에 참여한 애니플렉스의 모회사인 소니뮤직엔터테인먼트재팬이 저작권 침해를 이유로 유튜브에 삭제를 요청했습니다. X에서도 저작권자 신고로 영상이 차단됐습니다. 만들기는 사흘에서 닷새, 사라지는 데는 하루도 걸리지 않았습니다. 제작비는 기존 방식과 비교할 수 없을 만큼 낮아졌지만, 그 결과물을 둘러싼 권리는 여전히 예전 규칙에 묶여 있습니다. 여러분은 AI로 만든 팬 작품, 어디까지 허용해야 한다고 생각하시나요?",
+    "scenes": [
+      {
+        "n": 1,
+        "time": "0~3초",
+        "narration": "다섯 날, 이천 달러. 그렇게 만든 103분짜리 애니메이션이 천칠백만 번 재생됐습니다.",
+        "caption": "5일·2,000달러 → 103분 애니메이션 · 1,700만 조회",
+        "visual": "스마트폰 화면에 103분짜리 긴 영상 타임라인이 떠 있고, 옆에 작은 시계와 지폐 더미가 놓인다.",
+        "image_prompt": "3D Blender style render, a floating smartphone showing a very long video timeline bar, a small clock and a stack of banknotes beside it, dark studio background, cyan accent light, clean minimal composition, vertical 9:16"
+      },
+      {
+        "n": 2,
+        "time": "3~11초",
+        "narration": "개인 창작자가 AI 도구로 닷새 동안 약 2000달러를 들여 만든 팬 영상입니다. 아직 공식 애니메이션으로 나오지 않은 원작 최종장을 영상으로 구현했습니다.",
+        "caption": "개인 창작자 · AI 도구로 5일 · 약 2,000달러 · 미공개 최종장 구현",
+        "visual": "책상 앞 한 사람이 여러 AI 도구 창을 띄워 놓고, 캐릭터 설정 그림이 빠르게 쌓여 간다.",
+        "image_prompt": "3D Blender style render, a lone stylized creator at a desk surrounded by floating tool panels, many character concept cards stacking up rapidly, warm desk lamp, dark room, minimal 3D style, vertical 9:16"
+      },
+      {
+        "n": 3,
+        "time": "11~19초",
+        "narration": "길이가 103분이니 영화 한 편 분량이고, 걸린 시간은 일주일도 안 됩니다. 이 영상은 X에서 1700만회가 넘는 조회수를 기록했습니다.",
+        "caption": "103분 = 영화 한 편 · 1,700만 조회 돌파",
+        "visual": "조회수 카운터가 빠르게 올라가고, 뒤로 긴 필름 릴이 영화관 좌석 위로 감긴다.",
+        "image_prompt": "3D Blender style render, a giant glowing view counter spinning upward fast, a long film reel unwinding above rows of empty cinema seats, cyan and orange glow, dark minimal 3D scene, vertical 9:16"
+      },
+      {
+        "n": 4,
+        "time": "19~27초",
+        "narration": "그런데 28일, 원작 애니메이션 제작에 참여한 애니플렉스의 모회사인 소니뮤직엔터테인먼트재팬이 저작권 침해를 이유로 유튜브에 삭제를 요청했습니다. X에서도 저작권자 신고로 영상이 차단됐습니다.",
+        "caption": "12월 28일 · 저작권 신고로 유튜브 삭제 요청 · X 차단",
+        "visual": "조회수 카운터가 회색으로 꺼지고, 삭제 통보 문서와 차단 표시가 화면 위로 떠오른다.",
+        "image_prompt": "3D Blender style render, a huge view counter greying out, a removal notice document and a blocked sign floating over a dark screen, red warning glow, minimal 3D infographic look, vertical 9:16"
+      },
+      {
+        "n": 5,
+        "time": "27~34초",
+        "narration": "만들기는 사흘에서 닷새, 사라지는 데는 하루도 걸리지 않았습니다. 제작비는 기존 방식과 비교할 수 없을 만큼 낮아졌지만, 그 결과물을 둘러싼 권리는 여전히 예전 규칙에 묶여 있습니다.",
+        "caption": "만드는 데 5일, 사라지는 데 하루 · 규칙은 그대로",
+        "visual": "한쪽 저울에 빠르게 쌓이는 영상 파일, 다른 쪽에 무거운 법전이 놓여 저울이 기울는 장면.",
+        "image_prompt": "3D Blender style render, a balanced scale with a tall stack of video files on one pan and one heavy law book on the other pan, the scale tipping toward the book, dramatic side light, minimal 3D style, vertical 9:16"
+      },
+      {
+        "n": 6,
+        "time": "34~40초",
+        "narration": "여러분은 AI로 만든 팬 작품, 어디까지 허용해야 한다고 생각하시나요?",
+        "caption": "AI 팬 작품 — 어디까지 허용해야 할까?",
+        "visual": "화면에 두 개의 버튼이 나란히 떠오르고, 그 사이에 큰 물음표가 선다.",
+        "image_prompt": "3D Blender style render, two floating rounded buttons side by side with a large glowing question mark standing between them, dark minimal studio, soft rim light, vertical 9:16"
+      }
+    ],
+    "cautions": "1700만 조회는 AI타임스 기사 보도 기준이며 원 게시물이 삭제돼 직접 확인할 수 없다. 영상·작품의 실제 화면을 그대로 쓰지 말고 자체 제작 그래픽으로 설명한다. 원작 캐릭터 이미지를 재현하거나 특정 스튜디오를 비난하는 표현은 피하고, AI 제작 비용과 저작권 규칙의 충돌이라는 구조만 다룬다."
+  },
+  {
+    "id": "2026-12-31-02",
+    "date": "2026-12-31",
+    "published_at": "2026-12-30T17:50",
+    "category": "제품·기능",
+    "title": "춤 30종에 피아노까지…중국 애지봇, 사람 닮은 '로봇 아이돌' 공개",
+    "summary": "중국 로봇 기업 애지봇이 29일 키 1m74, 무게 49kg의 휴머노이드 '노라' 콘셉트 모델을 공개했다. 전신에 최대 103개 자유도를 적용해 발레·왈츠·플라멩코 등 30종 이상 춤을 추고, 21개 자유도의 손으로 피아노를 연주한다. 머리에는 29개 자유도와 40개 이상 인공 안면 근육을 넣어 30종 이상 미세 표정을 200밀리초 미만으로 구현한다. 자체 멀티모달 모델 '위타-옴니'가 음성·시선·표정·몸짓을 대화 내용에 맞춰 조율하고, 이전 대화를 기억해 이어 간다.",
+    "why": "로봇이 공연·광고 시장으로 들어오는 흐름을 가장 직관적으로 보여주는 사례다. 춤, 피아노, 표정이라는 시각 요소가 풍부해 영상으로 만들기 좋다.",
+    "hook": "키 1미터 74, 몸무게 49킬로그램. 사람과 거의 같은 로봇이 피아노를 칩니다.",
+    "scores": {
+      "화제성": 4,
+      "의외성": 5,
+      "대중성": 5,
+      "시각화 가능성": 5,
+      "일상생활 연관성": 3,
+      "정보 신뢰성": 4
+    },
+    "total": 26,
+    "metrics": {
+      "views": 9461,
+      "likes": null,
+      "status": "확인",
+      "note": "제3자 YouTube 채널(REC Anything) 공개 영상 조회수 9,461회(수집 시점), 좋아요 미확인. AI타임스 기사에는 조회수 수치 없음"
+    },
+    "article_url": "https://www.aitimes.com/news/articleView.html?idxno=219017",
+    "video_url": "https://www.youtube.com/watch?v=ASSsxvWEdtY",
+    "official_url": null,
+    "verification": "verified",
+    "top3": true,
+    "script": "키 1미터 74, 몸무게 49킬로그램. 사람과 거의 같은 로봇이 피아노를 칩니다. 중국 로봇 기업 애지봇이 29일 휴머노이드 로봇 노라의 콘셉트 모델을 공개했습니다. 성인 여성과 비슷한 외형에, 전신에 최대 103개의 자유도를 넣어 발레와 왈츠, 플라멩코까지 30종이 넘는 춤을 소화합니다. 21개 자유도를 가진 손으로는 악수도 하고 피아노도 연주합니다. 얼굴에는 40개가 넘는 인공 안면 근육을 넣어 30종 이상의 표정을 만들고, 반응 시간은 200밀리초가 채 안 됩니다. 자체 멀티모달 모델 위타-옴니는 대화 내용에 맞춰 목소리, 시선, 표정, 몸짓을 함께 조율하고, 여러 사람이 말할 때는 목소리가 나온 방향을 찾아 그 사람을 바라봅니다. 애지봇은 테마파크 공연과 행사 진행, 브랜드 홍보대사로 쓰겠다고 합니다. 공장에서는 효율이 가치를 정하지만, 무대에서는 로봇 자체가 사람들이 찾아오는 이유가 될 수 있다는 설명입니다. 여러분은 로봇 아이돌 공연, 표를 사서 볼 생각이 있으신가요?",
+    "scenes": [
+      {
+        "n": 1,
+        "time": "0~3초",
+        "narration": "키 1미터 74, 몸무게 49킬로그램. 사람과 거의 같은 로봇이 피아노를 칩니다.",
+        "caption": "키 1m74 · 49kg · 피아노 치는 휴머노이드",
+        "visual": "무대 조명 아래 사람 크기의 휴머노이드가 피아노 앞에 앉아 건반에 손을 올린다.",
+        "image_prompt": "3D Blender style render, a human-sized sleek humanoid robot sitting at a grand piano on a small stage, hands resting on the keys, spotlight from above, dark auditorium background, minimal 3D style, vertical 9:16"
+      },
+      {
+        "n": 2,
+        "time": "3~10초",
+        "narration": "중국 로봇 기업 애지봇이 29일 휴머노이드 로봇 노라의 콘셉트 모델을 공개했습니다. 성인 여성과 비슷한 외형에, 전신에 최대 103개의 자유도를 넣었습니다.",
+        "caption": "애지봇, 12월 29일 '노라' 공개 · 전신 103 자유도",
+        "visual": "로봇 전신 위에 관절 표시 점이 하나씩 켜지며 103이라는 숫자가 화면에 뜬다.",
+        "image_prompt": "3D Blender style render, a humanoid robot standing in a dark studio with glowing joint markers lighting up across its body, a large number 103 floating beside it, cyan wireframe accents, minimal 3D look, vertical 9:16"
+      },
+      {
+        "n": 3,
+        "time": "10~18초",
+        "narration": "발레와 왈츠, 플라멩코까지 30종이 넘는 춤을 소화합니다. 21개 자유도를 가진 손으로는 악수도 하고 피아노도 연주합니다.",
+        "caption": "춤 30종 이상 · 손 21 자유도 → 악수·피아노",
+        "visual": "로봇이 세 가지 다른 춤 자세로 빠르게 바뀌고, 이어서 건반 위 손가락 클로즈업이 이어진다.",
+        "image_prompt": "3D Blender style render, split composition of a humanoid robot in three dance poses plus a close-up of articulated mechanical fingers pressing piano keys, motion blur trails, dark stage, minimal 3D style, vertical 9:16"
+      },
+      {
+        "n": 4,
+        "time": "18~26초",
+        "narration": "얼굴에는 40개가 넘는 인공 안면 근육을 넣어 30종 이상의 표정을 만들고, 반응 시간은 200밀리초가 채 안 됩니다. 위타-옴니 모델은 대화에 맞춰 목소리, 시선, 표정, 몸짓을 함께 조율합니다.",
+        "caption": "인공 안면 근육 40개 이상 · 표정 30종 · 반응 200ms 미만",
+        "visual": "로봇 얼굴 클로즈업에 여러 표정이 연달아 나타나고, 주변에 목소리·시선·표정·몸짓 아이콘이 연결된다.",
+        "image_prompt": "3D Blender style render, close-up of a humanoid robot face cycling through several expressions, four small glowing icons for voice, gaze, expression and gesture connected by lines around it, soft studio light, minimal 3D style, vertical 9:16"
+      },
+      {
+        "n": 5,
+        "time": "26~34초",
+        "narration": "애지봇은 테마파크 공연과 행사 진행, 브랜드 홍보대사로 쓰겠다고 합니다. 공장에서는 효율이 가치를 정하지만, 무대에서는 로봇 자체가 사람들이 찾아오는 이유가 될 수 있다는 설명입니다.",
+        "caption": "테마파크 공연·행사 진행·홍보대사 · 무대에서는 로봇이 '볼거리'",
+        "visual": "테마파크 무대 위 로봇이 손을 흔들고, 그 앞에 모인 관객 실루엣이 환호하는 장면.",
+        "image_prompt": "3D Blender style render, a humanoid robot performing on a theme park stage waving to a crowd of stylized silhouettes, colorful stage lights, festive but minimal 3D style, vertical 9:16"
+      },
+      {
+        "n": 6,
+        "time": "34~40초",
+        "narration": "여러분은 로봇 아이돌 공연, 표를 사서 볼 생각이 있으신가요?",
+        "caption": "로봇 아이돌 공연 — 표를 살 만한가?",
+        "visual": "손에 쥔 티켓 한 장과 물음표가 나란히 떠오른다.",
+        "image_prompt": "3D Blender style render, a single glowing concert ticket floating beside a large question mark, dark minimal studio background, soft rim light, vertical 9:16"
+      }
+    ],
+    "cautions": "노라는 아직 콘셉트 모델이며 판매 가격, 양산 일정, 배터리 지속 시간은 공개되지 않았다. 기사도 시연 동작의 자율 수행 수준과 실제 관객 대응 능력은 추가 검증이 필요하다고 지적한다. 제3자 영상 제목의 '세계 최초' 같은 표현은 그대로 인용하지 않는다. 로봇 외형 묘사는 사실 범위(키·무게·자유도)까지만 한다."
+  },
+  {
+    "id": "2026-12-31-03",
+    "date": "2026-12-31",
+    "published_at": "2026-12-30T18:26",
+    "category": "실험·시연",
+    "title": "가중치 284바이트…41년 전 '슈퍼 마리오' 안에 언어모델을 넣은 개발자",
+    "summary": "개발자 윌리엄 에콜스가 구글 제미나이 4 네온을 활용해 1985년작 슈퍼 마리오 브라더스의 메모리 안에 초소형 신경망을 삽입, 첫 번째 스테이지를 스스로 통과하게 했다. 게임 클리어 최소 시간을 증명하려는 시도에서 발견된 메모리 오류(조작만으로 프로그램 주입이 가능한 버그)를 활용했다. 트랜스포머 언어모델도 게임기 CPU RAM 2048바이트 안에 구현했는데, 모델 가중치는 284바이트다.",
+    "why": "40년 전 8비트 게임기 안에서 AI가 돌아간다는 대비가 즉시 이해되고, 284바이트라는 숫자가 오래 남는다. 원본 영상 없이도 자체 그래픽으로 설명하기 쉬운 구조다.",
+    "hook": "가중치가 284바이트. 1985년 마리오 안에서 언어모델이 돌아갑니다.",
+    "scores": {
+      "화제성": 4,
+      "의외성": 5,
+      "대중성": 5,
+      "시각화 가능성": 4,
+      "일상생활 연관성": 3,
+      "정보 신뢰성": 4
+    },
+    "total": 25,
+    "metrics": {
+      "views": null,
+      "likes": null,
+      "status": "미확인",
+      "note": "AI타임스 기사에 조회수·좋아요 수치 없음"
+    },
+    "article_url": "https://www.aitimes.com/news/articleView.html?idxno=219003",
+    "video_url": null,
+    "official_url": null,
+    "verification": "verified",
+    "top3": true,
+    "script": "가중치가 284바이트. 1985년 마리오 안에서 언어모델이 돌아갑니다. 개발자 윌리엄 에콜스가 구글 제미나이 4 네온을 활용해, 1985년작 슈퍼 마리오 브라더스 게임 메모리 안에 초소형 신경망을 심었습니다. 그 신경망은 첫 번째 스테이지를 스스로 통과했습니다. 실마리는 게임 클리어 최소 시간을 증명하려던 시도에서 찾은 메모리 오류였습니다. 조작만으로 프로그램을 게임 안에 밀어 넣을 수 있는 버그였습니다. 그는 여기서 멈추지 않고 트랜스포머 언어모델까지 게임기 CPU 메모리 2048바이트 안에 구현했습니다. 모델 가중치는 284바이트입니다. 대화는 되지 않지만 마리오와 루이지 같은 이름을 소재로 문장을 만들어 냅니다. 다른 개발자들은 같은 기법으로 마리오 안에 둠과 지뢰찾기를 넣기도 했습니다. 제약을 극한까지 밀어붙이는 이런 실험은 모델을 얼마나 작게 만들 수 있는지에 대한 감각을 바꿉니다. 여러분은 40년 전 게임기에서 돌아가는 AI, 어디까지 작아질 수 있을 것 같으신가요?",
+    "scenes": [
+      {
+        "n": 1,
+        "time": "0~3초",
+        "narration": "가중치가 284바이트. 1985년 마리오 안에서 언어모델이 돌아갑니다.",
+        "caption": "가중치 284바이트 · 1985년 마리오 안의 언어모델",
+        "visual": "낡은 게임기와 카트리지 옆에 작은 신경망 회로가 떠오르고, 284라는 숫자가 강조된다.",
+        "image_prompt": "3D Blender style render, a retro game console and cartridge on a dark table with a tiny glowing neural network hovering above it, the number 284 highlighted, warm and cyan light mix, minimal 3D style, vertical 9:16"
+      },
+      {
+        "n": 2,
+        "time": "3~11초",
+        "narration": "개발자 윌리엄 에콜스가 구글 제미나이 4 네온을 활용해, 1985년작 슈퍼 마리오 브라더스 게임 메모리 안에 초소형 신경망을 심었습니다. 그 신경망은 첫 번째 스테이지를 스스로 통과했습니다.",
+        "caption": "개발자가 게임 메모리 안에 신경망 삽입 · 첫 스테이지 자율 클리어",
+        "visual": "픽셀풍 횡스크롤 무대를 작은 로봇 캐릭터가 스스로 달려 통과하고, 메모리 칸에 작은 회로가 들어가는 모습이 겹친다.",
+        "image_prompt": "3D Blender style render, a pixel-art style side-scrolling level built as a 3D diorama, a small robot character running through it automatically, tiny circuit blocks sliding into a memory grid behind it, minimal 3D style, vertical 9:16"
+      },
+      {
+        "n": 3,
+        "time": "11~19초",
+        "narration": "실마리는 게임 클리어 최소 시간을 증명하려던 시도에서 찾은 메모리 오류였습니다. 조작만으로 프로그램을 게임 안에 밀어 넣을 수 있는 버그였습니다.",
+        "caption": "클리어 최소 시간 증명 중 발견한 메모리 오류 · 조작만으로 프로그램 주입",
+        "visual": "타임라인 위에 스톱워치가 놓이고, 게임 화면 틈으로 코드 줄이 밀려 들어가는 장면.",
+        "image_prompt": "3D Blender style render, a stopwatch on a timeline with lines of glowing code squeezing through a crack in a game screen, glitch-like edge, dark minimal 3D scene, vertical 9:16"
+      },
+      {
+        "n": 4,
+        "time": "19~27초",
+        "narration": "그는 여기서 멈추지 않고 트랜스포머 언어모델까지 게임기 CPU 메모리 2048바이트 안에 구현했습니다. 모델 가중치는 284바이트입니다.",
+        "caption": "CPU RAM 2,048바이트 안의 트랜스포머 · 가중치 284바이트",
+        "visual": "2048칸짜리 작은 메모리 격자 위에 284바이트 블록이 놓이고, 그 옆으로 단어 조각이 튀어 나온다.",
+        "image_prompt": "3D Blender style render, a small grid of 2048 memory cells glowing, one tiny block labeled with 284 bytes sitting inside it, tiny word fragments popping out, dark background, cyan glow, minimal 3D infographic, vertical 9:16"
+      },
+      {
+        "n": 5,
+        "time": "27~34초",
+        "narration": "대화는 되지 않지만 마리오와 루이지 같은 이름을 소재로 문장을 만들어 냅니다. 다른 개발자들은 같은 기법으로 마리오 안에 둠과 지뢰찾기를 넣기도 했습니다.",
+        "caption": "대화는 안 되지만 문장 생성 · 같은 기법으로 둠·지뢰찾기 구현",
+        "visual": "작은 화면에 짧은 문장 조각이 흐르고, 옆에 3D 미로와 지뢰찾기 격자가 작게 떠오른다.",
+        "image_prompt": "3D Blender style render, a tiny screen showing short generated word fragments, beside it a small 3D maze and a minesweeper-style grid floating, retro and modern mix, dark minimal 3D style, vertical 9:16"
+      },
+      {
+        "n": 6,
+        "time": "34~40초",
+        "narration": "여러분은 40년 전 게임기에서 돌아가는 AI, 어디까지 작아질 수 있을 것 같으신가요?",
+        "caption": "40년 전 게임기 속 AI — 어디까지 작아질까?",
+        "visual": "게임기 카트리지 위로 점점 작아지는 모델 블록이 쌓이고, 옆에 물음표가 선다.",
+        "image_prompt": "3D Blender style render, a retro game cartridge with a stack of increasingly tiny glowing model blocks above it, a large question mark standing beside them, dark minimal studio, soft rim light, vertical 9:16"
+      }
+    ],
+    "cautions": "284바이트는 언어모델 가중치 크기이고, 전체 구현은 게임기 CPU RAM 2048바이트 안에서 이뤄졌다. 대화형 모델이 아니라 문장 조각을 만드는 수준이며, 게임 클리어는 개발자 블로그에 공개된 실험 결과다. 게임 화면을 그대로 쓰지 말고 자체 제작 그래픽으로 표현한다."
+  },
+  {
+    "id": "2026-12-31-04",
+    "date": "2026-12-31",
+    "published_at": "2026-12-30T18:37",
+    "category": "연구·발견",
+    "title": "AI가 쓴 토큰 79%는 이제 에이전트 몫…쓰는 주체가 사람이 아니게 됐다",
+    "summary": "AI 모델 중개 플랫폼 오픈라우터의 '2026년 AI 현황' 보고서 분석 결과, 플랫폼 토큰 사용량에서 AI 에이전트 비중이 1년 사이 19%에서 79%로 급증했다. 개방형 모델 이용 비중도 31%에서 78%로 늘었다. 분석 대상은 2025년 12월부터 2026년 11월까지 발생한 3,130조개 토큰과 2,090억건 요청이며, 2월 6일은 에이전트가 인간 사용자보다 많은 토큰을 소비한 첫날이었다.",
+    "why": "AI를 쓰는 주체가 사람에서 에이전트로 넘어갔다는 관점 전환이 강하다. 19%에서 79%, 31%에서 78%라는 두 숫자만으로 설명이 끝나는 구조라 정보 밀도가 높다.",
+    "hook": "1년 전에는 사람이 쓴 토큰이 81%였습니다. 지금은 반대입니다.",
+    "scores": {
+      "화제성": 4,
+      "의외성": 5,
+      "대중성": 4,
+      "시각화 가능성": 3,
+      "일상생활 연관성": 3,
+      "정보 신뢰성": 5
+    },
+    "total": 24,
+    "metrics": {
+      "views": null,
+      "likes": null,
+      "status": "미확인",
+      "note": "AI타임스 기사에 조회수·좋아요 수치 없음"
+    },
+    "article_url": "https://www.aitimes.com/news/articleView.html?idxno=219007",
+    "video_url": null,
+    "official_url": null,
+    "verification": "verified",
+    "top3": false,
+    "cautions": "오픈라우터 플랫폼을 거친 트래픽만 분석한 표본이라 전체 AI 사용량을 대표하지 않는다. 79%는 에이전트가 소비한 토큰 비중이며 사람이 아예 없어졌다는 뜻이 아니다."
+  },
+  {
+    "id": "2026-12-31-05",
+    "date": "2026-12-31",
+    "published_at": "2026-12-30T18:08",
+    "category": "실험·시연",
+    "title": "중국 'AI 예능' 열풍…가상 출연자 1000명 생존 게임이 880만 조회",
+    "summary": "중국에서 AI로 등장인물과 상황을 만든 예능이 인기를 끌면서 텐센트 비디오와 저장위성TV 등 주요 플랫폼이 제작에 뛰어들었다. 빌리빌리의 '십만 개의 도전'은 가상 출연자 1000명이 뗏목에서 생존 경쟁을 벌여 880만 조회를 넘었고, AI로 만든 학생 3000명이 숨바꼭질을 하는 에피소드는 650만 조회를 기록했다. 올해 1~10월 공개된 마이크로 드라마 약 55만편 중 94% 이상이 AI 제작이다.",
+    "why": "AI가 예능 출연자, 팬덤, 광고까지 만들어 내는 흐름은 낯설고 시각적으로 재미있다. 1000명, 880만, 55만편 같은 숫자가 구체적이라 짧게 설명할 수 있다.",
+    "hook": "출연자 1000명, 전부 가상 인물입니다. 이 예능이 880만 번 재생됐습니다.",
+    "scores": {
+      "화제성": 4,
+      "의외성": 4,
+      "대중성": 4,
+      "시각화 가능성": 5,
+      "일상생활 연관성": 3,
+      "정보 신뢰성": 4
+    },
+    "total": 24,
+    "metrics": {
+      "views": null,
+      "likes": null,
+      "status": "미확인",
+      "note": "AI타임스 기사에 영상별 조회수는 보도됐지만 플랫폼 원 페이지 확인은 못 함, 좋아요 수치 없음"
+    },
+    "article_url": "https://www.aitimes.com/news/articleView.html?idxno=219014",
+    "video_url": null,
+    "official_url": null,
+    "verification": "verified",
+    "top3": false,
+    "cautions": "조회수는 AI타임스 기사에 보도된 수치다. AI 예능이 실제 출연자 프로그램을 대체할 수 있는지는 아직 미지수이고, 제작자가 대사와 결과를 미리 설계하는 경우가 많다는 기사 지적을 함께 전한다."
+  },
+  {
+    "id": "2026-12-31-06",
+    "date": "2026-12-31",
+    "published_at": "2026-12-31T06:25",
+    "category": "사회 이슈",
+    "title": "스페이스X, '클로드'로 그록 몰래 학습…앤트로픽 항의에 중단",
+    "summary": "뉴욕타임스가 스페이스X 전현직 직원 10여명을 인용해, 스페이스X가 1년 넘게 앤트로픽 클로드의 응답을 자체 모델 그록 학습에 몰래 활용해왔다고 보도했다. 앤트로픽의 접속 차단이 반복되자 개인 계정과 제3자 코딩 플랫폼으로 우회했고, 코딩 사례 100만건 확보를 목표로 10만건을 수집한 것으로 전해졌다. 앤트로픽 항의로 수백명이 참여한 프로젝트가 중단됐고, 담당자들의 클로드 이용 권한은 영구 박탈됐다.",
+    "why": "경쟁사 모델에 질문을 던져 자기 모델을 학습시켰다는 사실이 충격적이고, 약관 위반이라는 쟁점이 명확하다. 머스크 CEO의 반박까지 있어 균형 잡힌 설명이 가능하다.",
+    "hook": "AI 기업이 경쟁사 AI에 몰래 질문을 던져 자기 모델을 학습시켰습니다.",
+    "scores": {
+      "화제성": 5,
+      "의외성": 5,
+      "대중성": 4,
+      "시각화 가능성": 3,
+      "일상생활 연관성": 2,
+      "정보 신뢰성": 4
+    },
+    "total": 23,
+    "metrics": {
+      "views": null,
+      "likes": null,
+      "status": "미확인",
+      "note": "AI타임스 기사에 조회수·좋아요 수치 없음"
+    },
+    "article_url": "https://www.aitimes.com/news/articleView.html?idxno=219036",
+    "video_url": null,
+    "official_url": null,
+    "verification": "verified",
+    "top3": false,
+    "cautions": "뉴욕타임스가 전현직 직원 10여명을 인용한 보도이며, 머스크 CEO는 그록이 약 130조개 토큰으로 학습해 클로드 데이터는 극소량이라고 반박했다. 의혹을 확정된 사실로 단정하지 않는다."
+  },
+  {
+    "id": "2026-12-31-07",
+    "date": "2026-12-31",
+    "published_at": "2026-12-30T17:40",
+    "category": "사회 이슈",
+    "title": "앤트로픽, 주력 모델에 '데이터 30일 보관' 의무화…기업 고객 반발",
+    "summary": "앤트로픽이 클로드 오퍼스 5.6의 API 이용 고객에게 별도 자격 요건을 갖추지 못하면 입력과 응답을 30일간 보관하는 조건을 수용하도록 했다. 조건을 충족하지 못하면 오퍼스 5.6 요청 자체가 거부된다. 데이터 무보관(ZDR)을 약속해 온 기업 고객들이 반발했고, 한 기업 CEO는 모델 제공업체와 고객 사이의 신뢰 붕괴라고 표현했다.",
+    "why": "AI 도입 계약의 숨은 조건인 데이터 보관 정책이 실제로 고객사를 흔드는 사례다. 기업용 AI를 설명할 때 바로 쓸 수 있는 실무 쟁점이다.",
+    "hook": "AI에 던진 질문 한 줄도, 이제는 30일 동안 남습니다.",
+    "scores": {
+      "화제성": 3,
+      "의외성": 4,
+      "대중성": 3,
+      "시각화 가능성": 2,
+      "일상생활 연관성": 2,
+      "정보 신뢰성": 5
+    },
+    "total": 19,
+    "metrics": {
+      "views": null,
+      "likes": null,
+      "status": "미확인",
+      "note": "AI타임스 기사에 조회수·좋아요 수치 없음"
+    },
+    "article_url": "https://www.aitimes.com/news/articleView.html?idxno=219020",
+    "video_url": null,
+    "official_url": null,
+    "verification": "verified",
+    "top3": false,
+    "cautions": "일반 클로드 앱 이용자는 이번 정책 변경의 영향을 받지 않으며 API 기업 고객 대상이다. 앤트로픽은 여러 세션에 걸친 공격 탐지를 위한 조치라고 설명하고, 고객 허가 없이 기업 데이터를 학습에 쓰지 않는다는 방침은 유지한다고 밝혔다."
+  },
+  {
+    "id": "2026-12-31-08",
+    "date": "2026-12-31",
+    "published_at": "2026-12-30T17:00",
+    "category": "사회 이슈",
+    "title": "바이트댄스 PC 조작 AI 에이전트, 최고 등급 취약점 방치…실제 공격 포착",
+    "summary": "보안업체 플루토 시큐리티는 바이트댄스의 오픈소스 PC 조작 AI 에이전트 'UI-TARS 데스크톱'의 MCP 서버에서 CVSS 최고 등급인 10.0점 취약점(CVE-2026-81735)을 발견했다. 지난 6월 신고 뒤 바이트댄스는 7월 깃허브 소스만 고치고 npm 패키지는 배포하지 않았으며, 11월에는 저장소를 읽기 전용으로 전환했다. 보안업체 벌컨체크가 악용 시도를 확인해 26일 실제 악용 취약점 목록에 올렸다.",
+    "why": "화면을 대신 조작하는 AI 에이전트의 보안 위험이 구체적 사례와 함께 드러난다. 이런 도구를 쓰는 사람이라면 바로 점검해야 할 경고다.",
+    "hook": "화면을 대신 조작해 주는 AI 에이전트에, 심각도 10점짜리 구멍이 남아 있습니다.",
+    "scores": {
+      "화제성": 3,
+      "의외성": 4,
+      "대중성": 2,
+      "시각화 가능성": 2,
+      "일상생활 연관성": 3,
+      "정보 신뢰성": 5
+    },
+    "total": 19,
+    "metrics": {
+      "views": null,
+      "likes": null,
+      "status": "미확인",
+      "note": "AI타임스 기사에 조회수·좋아요 수치 없음"
+    },
+    "article_url": "https://www.aitimes.com/news/articleView.html?idxno=219025",
+    "video_url": null,
+    "official_url": null,
+    "verification": "verified",
+    "top3": false,
+    "cautions": "구체적인 공격 대상과 피해 규모는 공개되지 않았다. 취약점은 HTTP 방식으로 서버를 실행할 때 외부에서 인증 없이 접근할 수 있는 문제이므로, 모든 사용 환경에 해당한다고 단정하지 않는다."
   }
 ]
