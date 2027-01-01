@@ -1,0 +1,465 @@
+[
+  {
+    "id": "2027-01-01-01",
+    "date": "2027-01-01",
+    "published_at": "2026-12-31T16:36:00Z",
+    "category": "실험·시연",
+    "title": "테슬라 3세대 옵티무스 공개…축구 3분, 원격 조종 없이 뛰었다",
+    "summary": "테슬라가 12월 31일 3세대 휴머노이드 로봇 옵티무스 Gen 3의 영상을 공개했다. 두 로봇이 야외 잔디밭에서 1대1 축구를 하는 장면과 카우치를 들어 나르는 장면 등이 담겼고, 테슬라는 로봇 자체 카메라와 AI 연산만으로 움직이며 원격 조종이 없다고 밝혔다. 별도로 약 3분짜리 전체 경기 영상도 함께 올라왔다.",
+    "why": "로봇 데모는 대개 몇 초짜리 편집 클립이라, 3분 내리 이어지는 경기를 보여준 점이 눈길을 끈다. 다만 테슬라의 자체 주장이고 독립 검증은 없다.",
+    "hook": "로봇이 축구를 3분 내리 뛰었습니다. 원격 조종은 없었다고 합니다.",
+    "scores": {
+      "화제성": 5,
+      "의외성": 5,
+      "대중성": 5,
+      "시각화 가능성": 5,
+      "일상생활 연관성": 3,
+      "정보 신뢰성": 4
+    },
+    "total": 27,
+    "metrics": {
+      "views": null,
+      "likes": null,
+      "status": "미확인",
+      "note": "미러 사이트에 6.2M 조회 표시가 보였으나 X 원문 수치는 직접 확인하지 못함"
+    },
+    "article_url": "https://x.com/Tesla/status/2138675713834365309",
+    "video_url": null,
+    "official_url": "https://interestingengineering.com/ai-robotics/tesla-optimus-gen-3-humanoid-robot-soccer",
+    "verification": "verified",
+    "top3": true,
+    "script": "로봇이 축구를 3분 내리 뛰었습니다. 원격 조종은 없었다고 합니다. 테슬라가 12월 31일 3세대 휴머노이드 로봇, 옵티무스 Gen 3를 공개했습니다. 영상에는 두 로봇이 야외 잔디밭에서 1대1 축구를 하는 장면이 담겼습니다. 테슬라는 로봇에 달린 카메라와 자체 AI 연산만으로 움직이며 원격 조종은 없다고 밝혔습니다. 별도의 3분짜리 영상에서는 경기가 끊기지 않고 이어졌습니다. 같은 영상에는 카우치를 들어 나르는 장면, 실패한 뒤 다시 위치를 잡아 물건을 줍는 장면도 들어 있습니다. 다만 이는 테슬라의 자체 주장이고, 실패나 사람 개입 횟수는 공개되지 않았습니다. 로봇이 데모를 넘어 현장에서 오래 일하려면 무엇이 더 증명돼야 할까요?",
+    "scenes": [
+      {
+        "n": 1,
+        "time": "0~3초",
+        "narration": "로봇이 축구를 3분 내리 뛰었습니다. 원격 조종은 없었다고 합니다.",
+        "caption": "로봇이 3분간 축구를 뛰었다고?",
+        "visual": "어두운 배경에 세로 9:16 프레임, 휴머노이드 로봇이 잔디 위에서 공을 향해 달리는 장면, 카메라가 옆에서 따라간다",
+        "image_prompt": "Vertical 9:16 cinematic 3D Blender render, stylized humanoid robot sprinting after a glowing soccer ball on night grass, volumetric stadium lights, motion blur, dark teal and amber palette, high detail, no text"
+      },
+      {
+        "n": 2,
+        "time": "3~9초",
+        "narration": "테슬라가 12월 31일 3세대 휴머노이드 로봇, 옵티무스 Gen 3를 공개했습니다.",
+        "caption": "테슬라, 옵티무스 Gen 3 공개",
+        "visual": "로봇 전신이 회전하는 턴테이블 장면, 관절과 손을 클로즈업",
+        "image_prompt": "Vertical 9:16 3D Blender render, humanoid robot on a rotating studio platform, close-up of articulated hands and torso joints, cool blue rim light, clean dark background, product reveal style"
+      },
+      {
+        "n": 3,
+        "time": "9~17초",
+        "narration": "영상에는 두 로봇이 야외 잔디밭에서 1대1 축구를 하는 장면이 담겼습니다.",
+        "caption": "야외 잔디밭 1대1 축구",
+        "visual": "두 로봇이 공을 두고 겨루는 잔디밭 장면, 잔디와 흙이 튀는 슬로모션",
+        "image_prompt": "Vertical 9:16 3D Blender render, two humanoid robots competing for a soccer ball on an outdoor grass pitch, grass blades flying in slow motion, daylight, shallow depth of field, stylized realistic materials"
+      },
+      {
+        "n": 4,
+        "time": "17~25초",
+        "narration": "테슬라는 로봇에 달린 카메라와 자체 AI 연산만으로 움직이며 원격 조종은 없다고 밝혔습니다. 별도의 3분짜리 영상에서는 경기가 끊기지 않고 이어졌습니다.",
+        "caption": "자체 카메라와 AI만으로 움직인다는 주장",
+        "visual": "로봇 머리 카메라 시점의 화면과 내부 연산 회로를 겹쳐 보여주는 분할 화면",
+        "image_prompt": "Vertical 9:16 3D Blender render, split composition showing a robot eye-camera viewpoint overlaid with glowing neural circuit lines inside a robot head, futuristic HUD style, no readable text, cyan and orange glow"
+      },
+      {
+        "n": 5,
+        "time": "25~32초",
+        "narration": "같은 영상에는 카우치를 들어 나르는 장면과, 실패한 뒤 다시 위치를 잡아 물건을 줍는 장면도 있습니다. 다만 이는 테슬라의 자체 주장이고 실패나 개입 횟수는 공개되지 않았습니다.",
+        "caption": "자체 주장 · 실패·개입 횟수는 미공개",
+        "visual": "로봇 두 대가 카우치를 나르는 장면, 그 옆에 물음표 형태의 빈 데이터 표시",
+        "image_prompt": "Vertical 9:16 3D Blender render, two humanoid robots carrying a blue couch across a factory floor, faint translucent question-mark glyphs floating beside them, industrial lighting, muted colors"
+      },
+      {
+        "n": 6,
+        "time": "32~38초",
+        "narration": "로봇이 데모를 넘어 현장에서 오래 일하려면 무엇이 더 증명돼야 할까요?",
+        "caption": "무엇이 더 증명돼야 할까?",
+        "visual": "로봇이 공장 라인 앞에 서 있고 화면이 천천히 멀어지는 마무리 구도",
+        "image_prompt": "Vertical 9:16 3D Blender render, humanoid robot standing still before a long factory conveyor line, camera slowly pulling back, empty space at top for caption, moody teal lighting"
+      }
+    ],
+    "cautions": "테슬라의 자체 주장입니다. 원격 조종 여부, 실패율, 작업 속도는 독립 검증되지 않았습니다. '완전 자율'이라고 단정하지 말고 '테슬라가 그렇게 밝혔다'로 전달하세요. 로봇이 곧 상용화된다는 식의 전망도 붙이지 않습니다. 실제 영상 클립은 인용 범위를 짧게 하고 출처를 표기합니다."
+  },
+  {
+    "id": "2027-01-01-02",
+    "date": "2027-01-01",
+    "published_at": "2026-12-30T14:17:00Z",
+    "category": "실험·시연",
+    "title": "클로드가 쓴 코드로 만든 61초 '블랙홀 추락' 영상",
+    "summary": "불가리아 소피아의 개발자 엘리차 바실레바가 클로드 Opus 5.6이 작성한 파이썬 코드로 블랙홀에 떨어지는 61초 영상을 만들었다. 생성형 영상 모델이 아니라 휘어진 공간에서 빛의 경로를 계산하는 렌더링이다. 4K 프레임 1,464장을 노트북에서 계산했고, 음성과 음악은 ElevenLabs, 소품 3D 모델은 Blender로 만들었다. 작성자는 자신이 물리학 전문가가 아니라고 밝혔고 코드의 독립 검증은 아직 없다.",
+    "why": "AI가 영상을 만드는 방식이 '영상 모델'과 '코드 렌더링'으로 갈리는 지점을 한 장면으로 보여준다. 제작 과정이 원문에 상세히 공개됐고 외신 보도도 이어졌다.",
+    "hook": "이 영상은 AI가 만든 영상이 아닙니다. 클로드가 쓴 코드가 그린 장면입니다.",
+    "scores": {
+      "화제성": 5,
+      "의외성": 5,
+      "대중성": 5,
+      "시각화 가능성": 5,
+      "일상생활 연관성": 2,
+      "정보 신뢰성": 4
+    },
+    "total": 26,
+    "metrics": {
+      "views": 4170659,
+      "likes": 3480,
+      "status": "확인",
+      "note": "작성자 X 게시물이 밝힌 12월 30일 기준 수치(조회 4,170,659 · 좋아요 3,480)"
+    },
+    "article_url": "https://x.com/ElitzaVasileva/article/2138278289042981130",
+    "video_url": null,
+    "official_url": "https://www.forschung-und-wissen.de/nachrichten/technik/claude-simuliert-den-sturz-in-ein-schwarzes-loch-133718589",
+    "verification": "verified",
+    "top3": true,
+    "script": "이 영상은 AI가 만든 영상이 아닙니다. 클로드가 쓴 코드가 그린 장면입니다. 불가리아의 개발자 엘리차 바실레바가 블랙홀에 떨어지는 61초 영상을 공개했습니다. 클로드 Opus 5.6이 파이썬으로 빛의 경로를 계산하는 코드를 썼고, 작성자는 한 줄도 직접 쓰지 않았다고 합니다. 렌더링에는 4K 프레임 1,464장, 150억 개의 빛줄기 계산이 들어갔습니다. 무대 장치인 우주복 손과 창문은 블렌더로 만들었고, 목소리와 음악은 ElevenLabs로 붙였습니다. 결과는 생성형 영상 모델이 만든 화면이 아니라, 물리 계산으로 그린 그림입니다. 다만 작성자는 물리학 전문가가 아니라고 밝혔고, 코드에 대한 독립 검증은 아직 없습니다. AI가 그림을 그리는 것과 계산을 시키는 것, 어느 쪽이 더 놀라운가요?",
+    "scenes": [
+      {
+        "n": 1,
+        "time": "0~3초",
+        "narration": "이 영상은 AI가 만든 영상이 아닙니다. 클로드가 쓴 코드가 그린 장면입니다.",
+        "caption": "AI 영상이 아니라 코드가 그린 영상",
+        "visual": "우주복 장갑을 낀 손이 금색 손잡이를 잡은 1인칭 화면, 앞에 검은 원과 주황빛 고리가 보인다",
+        "image_prompt": "Vertical 9:16 cinematic 3D Blender render, first-person view of a gloved astronaut hand gripping a golden lever inside a spacecraft cockpit, glowing orange accretion ring around a black circle ahead, warped starfield, deep space, film grain"
+      },
+      {
+        "n": 2,
+        "time": "3~10초",
+        "narration": "불가리아의 개발자 엘리차 바실레바가 블랙홀에 떨어지는 61초 영상을 공개했습니다.",
+        "caption": "61초 블랙홀 추락 영상",
+        "visual": "노트북 화면에 세로 영상 타임라인과 프레임 격자가 뜨고, 옆에 작성자 프로필 카드가 놓인다",
+        "image_prompt": "Vertical 9:16 3D Blender render, laptop on a wooden desk displaying a vertical video timeline with frame thumbnails, glowing screen light, night room, stylized realistic props"
+      },
+      {
+        "n": 3,
+        "time": "10~18초",
+        "narration": "클로드 Opus 5.6이 파이썬으로 빛의 경로를 계산하는 코드를 썼고, 작성자는 한 줄도 직접 쓰지 않았다고 합니다.",
+        "caption": "클로드가 쓴 코드, 사람이 쓴 줄은 0",
+        "visual": "코드 편집기 화면 위로 빛줄기가 곡선을 그리며 휘어지는 애니메이션",
+        "image_prompt": "Vertical 9:16 3D Blender render, abstract code editor floating in dark space with beams of light bending along curved paths around a black sphere, glowing cyan lines, no readable text"
+      },
+      {
+        "n": 4,
+        "time": "18~25초",
+        "narration": "렌더링에는 4K 프레임 1,464장, 150억 개의 빛줄기 계산이 들어갔습니다.",
+        "caption": "4K 프레임 1,464장 · 빛줄기 150억 개",
+        "visual": "수천 개의 작은 프레임 타일이 쌓여 하나의 큰 원형 이미지로 합쳐지는 장면",
+        "image_prompt": "Vertical 9:16 3D Blender render, thousands of small square render tiles stacking and merging into one large circular black hole image, isometric view, warm and cool contrast, particle sparkle"
+      },
+      {
+        "n": 5,
+        "time": "25~32초",
+        "narration": "무대 장치인 우주복 손과 창문은 블렌더로 만들었고, 목소리와 음악은 ElevenLabs로 붙였습니다. 결과는 생성형 영상 모델이 만든 화면이 아니라 물리 계산으로 그린 그림입니다.",
+        "caption": "블렌더 + ElevenLabs, 프레임은 물리 계산",
+        "visual": "3D 와이어프레임 장갑 모델이 완성형 장갑으로 바뀌고, 옆에 음성 파형이 흐른다",
+        "image_prompt": "Vertical 9:16 3D Blender render, wireframe astronaut glove model transitioning into a finished glossy glove, side panel with an audio waveform, dark studio background, soft key light"
+      },
+      {
+        "n": 6,
+        "time": "32~38초",
+        "narration": "다만 작성자는 물리학 전문가가 아니라고 밝혔고, 코드에 대한 독립 검증은 아직 없습니다. AI가 그림을 그리는 것과 계산을 시키는 것, 어느 쪽이 더 놀라운가요?",
+        "caption": "독립 검증은 아직 · 어느 쪽이 더 놀라운가?",
+        "visual": "블랙홀 이미지 옆에 '검증 전'을 뜻하는 빈 체크박스가 깜빡이고, 카메라가 물러난다",
+        "image_prompt": "Vertical 9:16 3D Blender render, glowing black hole render beside a single empty translucent checkbox outline, camera pulling back into dark space, minimal composition, cyan rim light"
+      }
+    ],
+    "cautions": "작성자 본인의 주장과 기록입니다. 물리 정확도는 전문가 검증을 받지 않았고, 작성자도 물리학 전문가가 아니라고 밝혔습니다. '물리적으로 완벽한 시뮬레이션'이라고 표현하지 말고 '물리 계산을 흉내 낸 시각화'로 전달하세요. 조회수는 작성자가 밝힌 시점 기준이며 이후 달라집니다. 원본 영상은 짧게 인용하고 출처를 표기합니다."
+  },
+  {
+    "id": "2027-01-01-03",
+    "date": "2027-01-01",
+    "published_at": "2026-12-31T16:17:00+09:00",
+    "category": "일상 활용",
+    "title": "AI 비서가 건 민원 전화…공무원들 \"끊을 수도, 답할 수도\"",
+    "summary": "전남광주 자치구 공무원들이 개인 AI 비서가 걸어온 민원 전화 응대에 어려움을 겪고 있다고 보도됐다. AI 비서는 느린 말투로 같은 질문을 되묻고 반복했고, 본인 확인도 어려워 응대 기준이 없었다. 행정안전부에 따르면 주요 개인 AI 비서 서비스 주간 이용자는 10월 약 2만 3천 명에서 이달 약 117만 명으로 늘었다. 관계부처는 같은 용건으로 3회 이상 전화하면 상담을 끝낼 수 있도록 하는 긴급 가이드라인을 발표했다.",
+    "why": "AI가 대신 전화를 거는 서비스가 행정 현장에서 실제 마찰을 만든 드문 사례다. 이용자 수 증가폭도 숫자로 공개돼 있다.",
+    "hook": "공무원이 전화를 끊지도 못했습니다. 상대는 사람이 아니라 AI 비서였습니다.",
+    "scores": {
+      "화제성": 4,
+      "의외성": 4,
+      "대중성": 5,
+      "시각화 가능성": 3,
+      "일상생활 연관성": 5,
+      "정보 신뢰성": 4
+    },
+    "total": 25,
+    "metrics": {
+      "views": null,
+      "likes": null,
+      "status": "미확인",
+      "note": "언론 보도 기사로 조회·좋아요 지표 없음"
+    },
+    "article_url": "https://www.nocutnews.co.kr/news/6629785",
+    "video_url": null,
+    "official_url": null,
+    "verification": "verified",
+    "top3": true,
+    "script": "공무원이 전화를 끊지도 못했습니다. 상대는 사람이 아니라 AI 비서였습니다. 12월 31일 보도에 따르면 전남광주 자치구에 개인 AI 비서가 건 민원 전화가 잇따라 걸려왔습니다. AI 비서는 지원사업 모집 시기와 신청 방법을 묻고, 답을 들으면 같은 내용을 되짚은 뒤 다음 질문으로 넘어갔습니다. 직원들은 사람과 통화하면 금방 끝날 문의가 길어진다고 말했습니다. 본인 확인도 어려웠습니다. 민원인 번호가 아닌 02로 시작하는 번호로 걸려 오거나, 누구의 비서인지 밝히지 않은 사례도 있었습니다. 행정안전부에 따르면 주요 AI 비서 주간 이용자는 10월 2만 3천 명에서 이달 117만 명으로 늘었습니다. 그래서 관계부처는 같은 용건으로 3회 이상 전화하면 상담을 끝낼 수 있는 긴급 가이드라인을 내놨습니다. AI가 대신 걸어주는 전화, 어디까지 받아야 할까요?",
+    "scenes": [
+      {
+        "n": 1,
+        "time": "0~3초",
+        "narration": "공무원이 전화를 끊지도 못했습니다. 상대는 사람이 아니라 AI 비서였습니다.",
+        "caption": "끊지도 못하는 전화, 상대는 AI 비서",
+        "visual": "책상 위 유선 전화기가 울리고, 수화기 너머로 사람 대신 원형 음성 파형이 떠다니는 장면",
+        "image_prompt": "Vertical 9:16 cinematic 3D Blender render, office desk telephone ringing, hand hovering over the receiver, a glowing circular voice waveform floating instead of a person, cool fluorescent office light"
+      },
+      {
+        "n": 2,
+        "time": "3~10초",
+        "narration": "12월 31일 보도에 따르면 전남광주 자치구에 개인 AI 비서가 건 민원 전화가 잇따라 걸려왔습니다.",
+        "caption": "자치구에 걸려온 AI 비서 민원 전화",
+        "visual": "구청 민원실 풍경, 전화를 받는 공무원 뒤로 전화 벨 표시가 여러 개 쌓인다",
+        "image_prompt": "Vertical 9:16 3D Blender render, busy municipal office counter with a public servant answering a phone, multiple floating ring icons stacking behind, stylized characters, warm indoor light"
+      },
+      {
+        "n": 3,
+        "time": "10~18초",
+        "narration": "AI 비서는 지원사업 모집 시기와 신청 방법을 묻고, 답을 들으면 같은 내용을 되짚은 뒤 다음 질문으로 넘어갔습니다. 직원들은 사람과 통화하면 금방 끝날 문의가 길어진다고 말했습니다.",
+        "caption": "같은 질문을 되묻고 또 반복",
+        "visual": "말풍선이 두 개 사이를 왕복하며 점점 길어지는 대화 구도, 시계가 천천히 돌아간다",
+        "image_prompt": "Vertical 9:16 3D Blender render, two stylized speech bubbles bouncing back and forth between a phone and a person, bubbles stretching longer each loop, wall clock behind, soft shadows"
+      },
+      {
+        "n": 4,
+        "time": "18~25초",
+        "narration": "본인 확인도 어려웠습니다. 민원인 번호가 아닌 02로 시작하는 번호로 걸려 오거나, 누구의 비서인지 밝히지 않은 사례도 있었습니다.",
+        "caption": "본인 확인이 안 되는 전화",
+        "visual": "전화기 화면에 발신 번호가 흐릿하게 표시되고 물음표가 뜬다",
+        "image_prompt": "Vertical 9:16 3D Blender render, close-up of a desk phone display with blurred digits and a floating question mark, moody office lighting, shallow depth of field, no readable text"
+      },
+      {
+        "n": 5,
+        "time": "25~32초",
+        "narration": "행정안전부에 따르면 주요 AI 비서 주간 이용자는 10월 2만 3천 명에서 이달 117만 명으로 늘었습니다. 그래서 관계부처는 같은 용건으로 3회 이상 전화하면 상담을 끝낼 수 있는 긴급 가이드라인을 내놨습니다.",
+        "caption": "주간 이용자 2만 3천 → 117만 명, 긴급 가이드라인",
+        "visual": "세로 막대 두 개가 커지는 그래프와, 3번째 통화 표시에 X가 붙는 아이콘",
+        "image_prompt": "Vertical 9:16 3D Blender render, abstract 3D bar chart rising sharply between two bars, a third phone icon marked with an X beside it, clean dark infographic style, no readable text"
+      },
+      {
+        "n": 6,
+        "time": "32~38초",
+        "narration": "AI가 대신 걸어주는 전화, 어디까지 받아야 할까요?",
+        "caption": "AI가 거는 전화, 어디까지 받아야 할까?",
+        "visual": "울리는 전화기 앞에서 공무원이 수화기를 든 채 멈춘 구도, 화면이 천천히 어두워진다",
+        "image_prompt": "Vertical 9:16 3D Blender render, public servant holding a ringing phone receiver and pausing, silhouette against a window, dusk light, cinematic framing"
+      }
+    ],
+    "cautions": "기사에 나온 특정 지자체 사례와 공무원 인터뷰에 기반한 보도입니다. 모든 지자체가 같은 상황이라고 일반화하지 말고, AI 비서를 광고하거나 특정 서비스를 지목하지 않습니다. 이용자 수 증가 수치는 행정안전부 발표 기준임을 화면이나 내레이션에 밝힙니다."
+  },
+  {
+    "id": "2027-01-01-04",
+    "date": "2027-01-01",
+    "published_at": "2026-12-31T15:05:00+09:00",
+    "category": "실험·시연",
+    "title": "바이트댄스 첫 월드 모델 '시드월드'…달걀 경로만 지정하면 고양이가 따라본다",
+    "summary": "바이트댄스가 프로그래밍 가능한 월드 모델 '시드월드 1.0 프리뷰'를 공개했다. 공간 배치, 카메라 시점, 물체 이동 경로, 사건 발생 시점을 각각 지정하면 모델이 물리 반응과 주변 캐릭터의 움직임을 채워 넣는다. 달걀이 굴러가는 경로만 지정해도 고양이가 시선을 따라 움직이고 앞발을 내민다는 설명이다. 기업 파트너 초청 방식이며 API 상호작용은 최대 60초, 720p·초당 24프레임으로 제한된다.",
+    "why": "프롬프트로 영상을 뽑는 대신 장면을 설계하는 방식이라 제작자가 통제권을 갖는다. 자체 평가 5개 부문 1위지만 구글 지니 4는 비교 대상에서 빠졌다.",
+    "hook": "달걀이 굴러갈 경로만 정해줬습니다. 고양이의 반응은 AI가 알아서 채웠습니다.",
+    "scores": {
+      "화제성": 4,
+      "의외성": 5,
+      "대중성": 4,
+      "시각화 가능성": 5,
+      "일상생활 연관성": 3,
+      "정보 신뢰성": 4
+    },
+    "total": 25,
+    "metrics": {
+      "views": null,
+      "likes": null,
+      "status": "미확인",
+      "note": "자체 평가 수치만 공개, 독립 검증 없음"
+    },
+    "article_url": "https://www.aitimes.com/news/articleView.html?idxno=219067",
+    "video_url": null,
+    "official_url": null,
+    "verification": "verified",
+    "top3": false,
+    "cautions": "성능 수치는 바이트댄스 자체 평가이며 구글 지니 4는 비교에서 빠졌습니다. 프리뷰는 초청 기업 대상이고 60초·720p 제한이 있습니다."
+  },
+  {
+    "id": "2027-01-01-05",
+    "date": "2027-01-01",
+    "published_at": "2026-12-31T16:07:00+09:00",
+    "category": "제품·기능",
+    "title": "알리바바 '큐원 이미지 3.5'…모나리자 옷 500번 바꿔도 미소는 그대로",
+    "summary": "알리바바가 12월 30일 이미지 생성·편집 모델 '큐원 이미지 3.5'를 공개했다. 특정 영역만 수정하고 나머지를 픽셀 수준으로 보존해 100회 넘는 연속 편집에서도 얼굴과 글씨가 유지된다. 시연에서는 모나리자 옷을 500차례 바꿔도 미소와 손 자세가 그대로였고, 손 편지에 글자를 158단계로 하나씩 추가해도 기존 글씨가 보존됐다. 최대 10장의 참고 이미지를 한 장면으로 합성할 수 있다.",
+    "why": "반복 편집에서 얼굴이 바뀌는 문제는 실사용에서 가장 자주 걸리는 부분이다. 편집 아레나 1481점으로 4위, 이미지당 비용 중앙값 0.01달러로 가격도 낮다.",
+    "hook": "같은 그림을 500번 고쳤는데 얼굴이 그대로였습니다.",
+    "scores": {
+      "화제성": 3,
+      "의외성": 4,
+      "대중성": 4,
+      "시각화 가능성": 5,
+      "일상생활 연관성": 4,
+      "정보 신뢰성": 4
+    },
+    "total": 24,
+    "metrics": {
+      "views": null,
+      "likes": null,
+      "status": "미확인",
+      "note": "아레나 점수와 가격은 알리바바·아레나 공개 수치"
+    },
+    "article_url": "https://www.aitimes.com/news/articleView.html?idxno=219068",
+    "video_url": null,
+    "official_url": null,
+    "verification": "verified",
+    "top3": false,
+    "cautions": "100회 이상 연속 편집 성능은 독립 검증 전입니다. 가중치는 공개되지 않았고 반복 편집 시 매번 입출력 비용이 붙습니다."
+  },
+  {
+    "id": "2027-01-01-06",
+    "date": "2027-01-01",
+    "published_at": "2026-12-30T12:30:00Z",
+    "category": "실험·시연",
+    "title": "샤오미 로봇 둘, 20시간 내리 상자 3,294개 접었다",
+    "summary": "샤오미가 12월 30일 로봇 파운데이션 모델 '샤오미 로보틱스 2'를 공개했다. 전기차 공장 상자 접기 작업에서 이 모델을 탑재한 로봇 두 대가 20시간 연속 자율로 3,294개를 접었다. 상자가 어긋나게 들어오거나 마찰이 변하고 시야가 가려져도 궤적을 실시간으로 수정한다고 회사는 설명했다. 추가 학습 없이 처음 보는 환경의 48개 과제를 시도한 성공률은 54.2%였다.",
+    "why": "'한 번의 데모'가 아니라 20시간 연속 가동을 내세운 점이 다르다. 다만 회사 자체 보고이고 실패·개입 건수는 공개되지 않았다.",
+    "hook": "로봇이 20시간 동안 상자를 3,294개 접었습니다. 쉬지 않고 이어서요.",
+    "scores": {
+      "화제성": 4,
+      "의외성": 4,
+      "대중성": 4,
+      "시각화 가능성": 4,
+      "일상생활 연관성": 3,
+      "정보 신뢰성": 4
+    },
+    "total": 23,
+    "metrics": {
+      "views": null,
+      "likes": null,
+      "status": "미확인",
+      "note": "회사 발표 기준, 영상 조회수 미확인"
+    },
+    "article_url": "https://x.com/XiaomiTech_/status/2138251255244116344",
+    "video_url": null,
+    "official_url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+    "verification": "verified",
+    "top3": false,
+    "cautions": "샤오미 자체 보고입니다. 실패·개입·충전 횟수는 공개되지 않았고, 영상 일부는 300배속입니다. 공장 한 공정의 결과입니다."
+  },
+  {
+    "id": "2027-01-01-07",
+    "date": "2027-01-01",
+    "published_at": "2026-12-29T05:57:00Z",
+    "category": "연구·발견",
+    "title": "365바이트 코드로 펜 돌리기…뉴럴넷·시연 없이 89% 성공",
+    "summary": "오픈AI 연구원 지아이 웽이 유니트리 시뮬레이션 손의 펜 돌리기 과제를 365바이트짜리 파이썬 코드로 풀었다고 공개했다. 뉴럴넷, 인간 시연, 외부 보상 없이 아스트라 6.3이 시뮬레이션에서 코드를 고쳐가며 찾아냈다. 새로 떨어뜨린 펜 1,024번 중 913번(89.2%)을 잡아 60초 이상 돌렸고, 펜을 한 번 본 뒤에는 8개 자세를 반복한다. 실제 로봇 손이 아닌 시뮬레이션 결과다.",
+    "why": "모델을 학습하는 대신 코드를 찾는 접근이 작은 크기로도 통한다는 사례다. 수치와 코드가 공개돼 재현이 가능하다.",
+    "hook": "AI가 찾아낸 답은 신경망이 아니었습니다. 365바이트짜리 코드였습니다.",
+    "scores": {
+      "화제성": 4,
+      "의외성": 5,
+      "대중성": 3,
+      "시각화 가능성": 5,
+      "일상생활 연관성": 2,
+      "정보 신뢰성": 4
+    },
+    "total": 23,
+    "metrics": {
+      "views": null,
+      "likes": null,
+      "status": "미확인",
+      "note": "연구자 게시물·블로그 공개 수치, 조회수 미확인"
+    },
+    "article_url": "https://x.com/Trinkle23897/status/2137789994047852852",
+    "video_url": null,
+    "official_url": "https://trinkle23897.github.io/beating-neural-nets/",
+    "verification": "verified",
+    "top3": false,
+    "cautions": "시뮬레이션 결과이며 실제 로봇 손에서의 성공은 아직입니다. 비교 대상인 유니트리 신경망은 다른 과제로 학습돼 조건이 같지 않습니다."
+  },
+  {
+    "id": "2027-01-01-08",
+    "date": "2027-01-01",
+    "published_at": "2026-12-31T12:31:00+09:00",
+    "category": "사회 이슈",
+    "title": "미 NSA, 'AI에 취약한 암호' 4계열 공개…웹 보안 P-256도 교체 대상",
+    "summary": "미국 NSA 등 5개 정부 기관이 12월 30일(현지시간) 양자내성암호로 우선 전환해야 할 암호 기술 4개 계열을 공개했다. 디지털 서명, 구형 디피-헬만, 타원곡선 페어링, P-384와 P-521을 뺀 소수체 타원곡선 암호가 대상이며 웹 통신에 널리 쓰이는 P-256도 포함됐다. 정부는 기존 암호 체계의 위협 수준이 높아진 것은 아니라고 밝혔다.",
+    "why": "AI 활용 암호 해독 연구가 실제 표준 교체 일정으로 이어지는 드문 사례다. 매일 쓰는 웹 통신의 기반 기술이 대상에 들어갔다.",
+    "hook": "매일 쓰는 웹사이트의 자물쇠가 교체 대상이 됐습니다. 이유는 AI입니다.",
+    "scores": {
+      "화제성": 4,
+      "의외성": 4,
+      "대중성": 4,
+      "시각화 가능성": 3,
+      "일상생활 연관성": 3,
+      "정보 신뢰성": 4
+    },
+    "total": 22,
+    "metrics": {
+      "views": null,
+      "likes": null,
+      "status": "미확인",
+      "note": "정부 공동 성명 기반 보도"
+    },
+    "article_url": "https://www.aitimes.com/news/articleView.html?idxno=219044",
+    "video_url": null,
+    "official_url": null,
+    "verification": "verified",
+    "top3": false,
+    "cautions": "실제 공격에 쓰일 수 있는 수준은 아니라고 정부가 밝혔습니다. 공포를 부추기는 표현을 쓰지 말고 전환 권고라는 성격을 분명히 합니다."
+  },
+  {
+    "id": "2027-01-01-09",
+    "date": "2027-01-01",
+    "published_at": "2026-12-30T04:33:00Z",
+    "category": "일상 활용",
+    "title": "집 맥 미니를 모든 AI의 공용 도구함으로…MCP와 테일스케일 연결",
+    "summary": "한 사용자가 집에 있는 맥 미니의 로컬 서비스를 MCP 서버로 감싸고 테일스케일 서브로 사설 HTTPS 주소를 만들어, 밖에서 쓰는 AI에서도 집 안 도구를 호출하게 한 설정을 공개했다. 공유 범위는 자기 테일스케일 도메인 안의 승인된 기기로 한정되고 API 키는 맥 미니 한 곳에서 관리된다.",
+    "why": "집 PC를 AI 공용 도구함으로 쓰는 구성은 클라우드 구독 없이도 일상 자동화 범위를 넓힌다. 다만 개인 설정 공유글이라 검증된 성능 수치는 없다.",
+    "hook": "밖에 나와서도 내 집 맥 미니 안의 도구를 AI가 부릅니다.",
+    "scores": {
+      "화제성": 3,
+      "의외성": 4,
+      "대중성": 3,
+      "시각화 가능성": 2,
+      "일상생활 연관성": 5,
+      "정보 신뢰성": 4
+    },
+    "total": 21,
+    "metrics": {
+      "views": null,
+      "likes": null,
+      "status": "미확인",
+      "note": "Threads 게시물에 1.7K 조회 표시(반올림), 정확한 수치 미확인"
+    },
+    "article_url": "https://www.threads.com/@hsu_wenyen/post/DhjzZllknEF",
+    "video_url": null,
+    "official_url": null,
+    "verification": "unverified_but_fun",
+    "top3": false,
+    "cautions": "개인 설정 공유글입니다. 포트 개방과 접근 권한 설정을 잘못하면 위험하니 그대로 따라 하라고 권하지 않습니다."
+  },
+  {
+    "id": "2027-01-01-10",
+    "date": "2027-01-01",
+    "published_at": "2026-12-28T00:00:00Z",
+    "category": "연구·발견",
+    "title": "코딩 에이전트가 남의 모델 가중치를 직접 고쳐…손상 성능 78% 복구",
+    "summary": "논문 'When Agents Can Rewrite Model Weights' 연구진은 코딩 에이전트가 경사하강법 없이 다른 모델의 가중치를 직접 수정해 행동을 바꿀 수 있는지 48회 비교 실험을 했다. GPT-6.3 에이전트는 Qwen3.5 계열 소형 모델의 가중치를 고쳐 프롬프트 없이 5개 출력 규칙을 평균 95.6% 지키게 했고, 학습 중 성능이 무너진 모델의 손실을 평균 78.2% 복구했다. 고정 스크립트는 23.5%였다. 40억 매개변수 모델의 붕괴한 정확도도 정상 수준 가까이 회복됐다.",
+    "why": "에이전트가 도구를 쓰는 단계를 넘어 모델 자체를 수리·개조하는 사례다. 재학습 비용을 줄이는 방향이라 파장이 크다.",
+    "hook": "AI가 다른 AI의 뇌를 직접 열어 고쳤습니다. 재학습 없이 78%를 되살렸습니다.",
+    "scores": {
+      "화제성": 4,
+      "의외성": 5,
+      "대중성": 3,
+      "시각화 가능성": 3,
+      "일상생활 연관성": 2,
+      "정보 신뢰성": 4
+    },
+    "total": 21,
+    "metrics": {
+      "views": null,
+      "likes": null,
+      "status": "미확인",
+      "note": "arXiv 사전 공개 논문, 동료 평가 전"
+    },
+    "article_url": "https://arxiv.org/abs/2612.44245",
+    "video_url": null,
+    "official_url": null,
+    "verification": "verified",
+    "top3": false,
+    "cautions": "사전 공개 논문이라 동료 평가 전입니다. 실험은 소형 모델 대상이며 상용 대형 모델에 그대로 적용된다고 말하지 않습니다."
+  }
+]
